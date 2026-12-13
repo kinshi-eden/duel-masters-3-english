@@ -1,0 +1,24 @@
+# game data: never commit ROMs, saves or savestates
+*.gba
+*.sav
+*.ss[0-9]
+*.ss
+*.svs
+script_jp/
+
+# build output (only the banner cache is tracked; the patches to share are in release/)
+build/*
+!build/banner_masks.json
+
+# local tools and analysis output
+tools/armips/armips.exe
+tools/mgba/
+tools/mgba-dev/
+tools/psp/
+emu/
+analysis/
+__pycache__/
+*.pyc
+
+# working notes (kept locally)
+NOTES.md
