@@ -1,0 +1,40 @@
+﻿Duel Masters 3 (Game Boy Advance) - patch di traduzione italiana
+================================================================
+
+Traduzione amatoriale, 15 dicembre 2026 (prima versione).
+Qui ci sono solo le patch: serve la tua ROM giapponese. Nessuna ROM è inclusa.
+
+COME SI USA
+  1. Apri un programma per patch BPS, per esempio Rom Patcher JS (nel browser) o Floating IPS (Flips).
+  2. Scegli la ROM giapponese originale e la patch corrispondente, poi salva la nuova ROM.
+
+  ROM: Duel Masters 3 (Japan), Rev 1                       CRC32 D2B9CFB6
+  patch: Duel Masters 3 (Italian).bps                      -> 407C29A2 (16 MB)
+  ROM: Duel Masters 3 (Japan), Rev 0                       CRC32 D65E3E03
+  patch: Duel Masters 3 (Italian) (Rev 0).bps              -> 407C29A2 (16 MB)
+
+  Le patch controllano la ROM: se compare un errore di checksum, la ROM non è quella indicata sopra
+  (deve essere originale: non modificata, non tagliata).
+
+  MODO FACILE: apri "Duel Masters 3 Italian Patcher.html" nel browser e scegli la ROM.
+  Funziona offline e riconosce da sola l'edizione. Se aggiungi anche la tua ROM di Duel Masters 2, il gioco
+  riceve le vecchie carte dei Set 1-5, le loro buste nel negozio e un quinto mazzo per ogni rivale del
+  Duello libero (CRC32 finale: 4608A1FE).
+
+COSA È TRADOTTO
+  Dialoghi, menu, messaggi di duello, regole, testi delle carte e scritte nella grafica.
+  Restano in inglese i nomi di carte, razze, personaggi, mazzi ed espansioni, le password e alcune
+  scritte brevi (per esempio DECK No., SORT, START, YOU LOSE). Termini usati: innesco scudo = shield trigger,
+  rottura doppia = double breaker, asso nella manica = trump card.
+
+BUONO A SAPERSI
+  - Inizia una nuova partita; per scrivere i nomi usa la scheda ABC. La tastiera non ha lettere accentate.
+  - I testi lunghi delle carte scorrono premendo GIÙ.
+  - Le password sono in PASSWORD.txt.
+  - È una prima versione, controllata nell'emulatore solo in parte (inizio, menu, alcuni duelli) e non
+    ancora riletta da una persona di madrelingua. Non provati: cavo Game Link, finali, hardware reale.
+    Segnala pure errori e frasi strane!
+  - In giapponese restano alcune immagini (dettagli minori) e i titoli di coda.
+
+Progetto amatoriale senza scopo di lucro, non affiliato a Takara Tomy, Shogakukan o Wizards of the Coast.
+Per favore, non condividere ROM, nemmeno quelle già modificate.

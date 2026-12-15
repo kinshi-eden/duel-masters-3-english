@@ -7,6 +7,9 @@ the game; everything game-specific is read from your own copy of the Japanese RO
 Just want to play? Everything is in [`release/`](release): open `Duel Masters 3 English Patcher.html` in your browser
 (it works offline) or apply the `.bps` patch for your ROM; `release/README.txt` has the details.
 
+**Italiano:** there is also an Italian version in [`release/italian/`](release/italian): open `Duel Masters 3 Italian Patcher.html` in your browser, or apply the Italian `.bps` patch for your ROM
+(instructions in Italian: `release/italian/LEGGIMI.txt`).
+
 **New cards (optional):** [`release/new-cards/`](release/new-cards) holds a second patcher page that also adds 236
 newer cards (sets DM-09 to DM-12). It works with or without a Duel Masters 2 ROM: without one, the old cards
 (sets 1-5) and the new cards come with placeholder pictures, and you can put your own pictures on the new cards.
@@ -65,6 +68,7 @@ ROM the page also applies the extras patch and adds that ROM's art; without it, 
 | `translation/` | Translation sources (story, menus, battle text, card names and card text); `tools/merge.py` applies them to `script_en/` |
 | `tools/` | Build pipeline: `build.py` runs text insertion, the VWF assembly (`vwf.asm`), and the graphics scripts (`*_gfx.py`, `imgtext.py`) |
 | `tools/art/` | Hand-drawn replacement graphics (WIN! oval, classroom sign); see `tools/art/README.txt` |
+| `italian/` | The files of the Italian version and its build script (see below) |
 | `release/` | The patches and patcher pages made by this build (no ROM data: they only work with your own ROMs) |
 | `build/banner_masks.json` | Cached banner letter shapes, so the build needs neither Pillow nor the Arial Black font |
 
@@ -74,6 +78,24 @@ ROM the page also applies the extras patch and adds that ROM's art; without it, 
   the names from the English Duel Masters Wiki.
 - This is a non-commercial fan project and is not affiliated with Takara Tomy, Shogakukan or Wizards of the Coast.
   Please don't share ROMs or patched ROMs.
+
+## Italian version
+
+`italian/` holds only the files that differ from the English version: the Italian text
+(`italian/translation/zzz_italian.txt`, applied after the English sources) and Italian copies of the tools that draw
+words into the graphics. With everything from "Building" in place, run from the repository root:
+
+```
+python italian/build_italian.py
+```
+
+It copies the repository to `build/italian/`, puts the Italian files over it and builds there. The result is
+`build/italian/build/DM3_IT_base.gba` (CRC32 `407C29A2`), `DM3_IT.bps` and, with the optional ROMs of the sections above,
+the Rev 0 patch, `DM3_IT.gba` (CRC32 `4608A1FE`) and the Italian patcher page.
+
+A change to an English tool that also exists in `italian/tools/` has to be made there too. Card, race, character, deck
+and set names stay in English. This is a first version: it was only partly checked in an emulator and has not been
+proofread by a native speaker yet, so corrections are welcome. The new-cards patcher page is English only.
 
 ## Licence
 
