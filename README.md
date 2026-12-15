@@ -35,8 +35,8 @@ python cardrows.py                                        # card list rows -> bu
 python build.py ../script_en DM3_EN                       # -> build/DM3_EN_base.gba, build/DM3_EN.bps, ...
 ```
 
-The build makes two ROMs. `build/DM3_EN_base.gba` is the translation-only ROM, 16 MB, CRC32 `492E4620` (the release
-build); `build/DM3_EN.bps` is the release patch that produces it. `build/DM3_EN_main.gba` (CRC32 `CBEDC839`) also has
+The build makes two ROMs. `build/DM3_EN_base.gba` is the translation-only ROM, 16 MB, CRC32 `EF96D942` (the release
+build); `build/DM3_EN.bps` is the release patch that produces it. `build/DM3_EN_main.gba` (CRC32 `6D55575B`) also has
 the old cards (Sets 1-5), booster packs for them and a fifth "ultimate" deck per Free Duel rival;
 `build/DM3_EN_extras.bps` turns the first ROM into the second. Players get these extras only together with their own
 Duel Masters 2 ROM, through the patcher page (see below).
@@ -54,7 +54,7 @@ also copies data that moved.
 pack designs for the five old sets. If `Duel Masters 2 - Kirifuda Shoubu Ver. (Japan).gba` (CRC32 `4D6A5E1D`) is in
 the repository root as well, the last build steps (`tools/oldart_gfx.py`, `tools/oldpacks_art.py`) copy them into
 `build/DM3_EN.gba` (big pictures with the English names drawn on, small duel pictures, list thumbnails, pack
-pictures), which then has CRC32 `20023E87`; the other ROMs and the `.bps` files stay without them. The build also
+pictures), which then has CRC32 `86BAA1E5`; the other ROMs and the `.bps` files stay without them. The build also
 writes `build/oldcards_addon.json` (only the English-name pixels and addresses, no DM2 data). With that and the Rev 0
 converter (see above) present, the build runs `tools/make_patcher_html.py`, which makes `build/share/Duel Masters 3
 English Patcher.html`: the offline page players use to patch either Japanese release. With their own Duel Masters 2

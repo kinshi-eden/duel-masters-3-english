@@ -1,7 +1,7 @@
 Duel Masters 3 - English translation patch (fan translation)
 =============================================================
 
-Build date: 8 December 2026
+Build date: 15 December 2026
 
 How to patch (the easy way)
   1. Open "Duel Masters 3 English Patcher.html" (from this zip) in your browser. It works offline;
@@ -14,7 +14,7 @@ How to patch (the easy way)
   The page checks every step; if your ROM isn't one it knows, it tells you instead of making a broken file.
   It needs a current browser (Chrome, Edge, Firefox or Safari from 2023 or later).
 
-The English ROM is 16 MB (16,777,216 bytes), CRC32 492E4620 (20023E87 with the Duel Masters 2 extras).
+The English ROM is 16 MB (16,777,216 bytes), CRC32 EF96D942 (86BAA1E5 with the Duel Masters 2 extras).
 
 Patching by hand (BPS patcher)
   If you prefer your own patcher (Rom Patcher JS, Floating IPS / Flips), use the patch for your release.
@@ -82,6 +82,8 @@ Changes since the release of 26 November 2026
   - Rival 6 is now called Jamira (was "Jabira").
   - The card pictures' name bars keep their original look: the Japanese name is now covered by the
     bar's own pattern instead of a plain colour.
+  - Free Duel rival screen: the small PUZZLE DECK label had leftover pixels of the Japanese text under it.
+    (fixed 15 December 2026; saves keep working)
 
 Passwords
   Enter them at the DM Center > Password, on the ABC tab. The original Japanese passwords

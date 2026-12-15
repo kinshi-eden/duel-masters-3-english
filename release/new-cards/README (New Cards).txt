@@ -13,9 +13,9 @@ How to patch
   4. Step 3: tick "Add the new cards".
   5. Optional: pick your own pictures of the new cards (see below).
   6. Click "Create English ROM" and save "Duel Masters 3 (English) (New Cards).gba".
-  A ROM made by the regular patcher page with Duel Masters 2 (CRC32 20023E87) can be put in box 1 instead.
+  A ROM made by the regular patcher page with Duel Masters 2 (CRC32 86BAA1E5) can be put in box 1 instead.
 
-The ROM with the new cards has CRC32 8347553B (32 MB) when made with the Duel Masters 2 ROM and EC000B0C when made
+The ROM with the new cards has CRC32 2253878F (32 MB) when made with the Duel Masters 2 ROM and 4D14D9B8 when made
 without it. With your own pictures the CRC differs.
 A ROM made without the Duel Masters 2 ROM cannot be given the original old-card pictures later: start again from
 your Japanese ROM with both ROMs in the boxes.
@@ -27,7 +27,7 @@ The new cards' pictures
   at the end are ignored). A whole card scan is cut to its picture window; any other picture is used whole.
   JPG, PNG and WebP work. The page tells you how many cards it matched; the list of names is on the page.
 
-  You can also put pictures on later: pick the ROM with the new cards (CRC32 8347553B) in box 1, tick the new cards,
+  You can also put pictures on later: pick the ROM with the new cards (CRC32 2253878F) in box 1, tick the new cards,
   pick the pictures.
 
 Get the new cards in the game
