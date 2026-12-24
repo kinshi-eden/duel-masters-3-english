@@ -1,11 +1,11 @@
 Duel Masters 3 - English translation patch (fan translation)
 =============================================================
 
-Build date: 15 December 2026
+Build date: 25 December 2026
 
 How to patch (the easy way)
-  1. Open "Duel Masters 3 English Patcher.html" (from this zip) in your browser. It works offline;
-     nothing is uploaded.
+  1. Open "Duel Masters 3 English Patcher.html" in your browser (on GitHub: click the file, then "Download
+     raw file", and open the downloaded file). It works offline; nothing is uploaded.
   2. Pick your Japanese Duel Masters 3 ROM. Both Japanese releases work; the page finds out which one
      you have.
   3. Optional: pick your Duel Masters 2 ROM too. Only then the game also gets the old cards, the old
@@ -13,8 +13,14 @@ How to patch (the easy way)
   4. Click "Create English ROM" and save "Duel Masters 3 (English).gba".
   The page checks every step; if your ROM isn't one it knows, it tells you instead of making a broken file.
   It needs a current browser (Chrome, Edge, Firefox or Safari from 2023 or later).
+  Android: open the page with Chrome or Firefox, not with "HTML Viewer". iPhone / iPad: the Files preview
+  cannot run it; use a computer, or an app that runs local web pages (for example Documents by Readdle).
 
-The English ROM is 16 MB (16,777,216 bytes), CRC32 EF96D942 (86BAA1E5 with the Duel Masters 2 extras).
+  This patcher does not add the 236 new cards (sets DM-09 to DM-12, password NEWCARDS). For those use
+  "Duel Masters 3 English Patcher (New Cards).html" in the folder release/new-cards of
+  github.com/kinshi-eden/duel-masters-3-english.
+
+The English ROM is 16 MB (16,777,216 bytes), CRC32 93079AC9 (07A1FCFC with the Duel Masters 2 extras).
 
 Patching by hand (BPS patcher)
   If you prefer your own patcher (Rom Patcher JS, Floating IPS / Flips), use the patch for your release.
@@ -66,6 +72,27 @@ Optional: the extras that need Duel Masters 2
     switches back). The story is not changed. A win
     over an ultimate deck is counted like a win over that rival's first deck.
 
+Good to know
+  - Start a new game with the English ROM, and type your name on the abc or ABC tab (small and capital
+    letters). (Saves of an older version of this patch keep working.)
+  - Still in Japanese: the staff credits of the ending, and the kana tabs of the keyboard (you need them for the
+    original Japanese passwords). If you find anything else in Japanese, please report it.
+
+Changes since the release of 15 December 2026
+  Saves keep working.
+  - Duel messages with long card names no longer run out of the box or lose their first letters, and long lines no
+    longer erase a piece of the box's right frame.
+  - Now in English: the tournament titles on the duel status screen, the titles of the badge shop, the prize card and
+    the link error screen, the card trade screens and the values in the Card Changer.
+  - The names and round labels in the Battle Arena are no longer garbled. The Talk button says Talk (it was Auto).
+  - Free Duel rival screen: the label says YOUR DECK (it was PUZZLE DECK), and the win rate has its decimal point.
+  - The names of the Survivors in the duel window are bright and easy to read.
+  - Big card pictures: the name bars of Dark Hydra and Ultimate Dragon are whole again, and many other cards lose
+    a black dot next to the name.
+  - Card names in duel messages, help and Arena tips now match the cards. About 20 card texts, several names in the
+    story and the messages of five tap abilities are corrected.
+  - The patcher page explains more clearly what is wrong with a file (zip file, changed ROM, another game).
+
 Changes since the release of 26 November 2026
   New
   - A patcher page ("Duel Masters 3 English Patcher.html"): patch in the browser, offline, with every
@@ -82,12 +109,12 @@ Changes since the release of 26 November 2026
   - Rival 6 is now called Jamira (was "Jabira").
   - The card pictures' name bars keep their original look: the Japanese name is now covered by the
     bar's own pattern instead of a plain colour.
-  - Free Duel rival screen: the small PUZZLE DECK label had leftover pixels of the Japanese text under it.
+  - Free Duel rival screen: the small label above your deck had leftover pixels of the Japanese text under it.
     (fixed 15 December 2026; saves keep working)
 
 Passwords
-  Enter them at the DM Center > Password, on the ABC tab. The original Japanese passwords
-  still work too. Card passwords work once; WANTDP and GETBADGES can be used again.
+  Enter them at the DM Center > Password: press R twice until the ABC tab (capital letters) is lit. The
+  original Japanese passwords still work too. Card passwords work once; WANTDP and GETBADGES can be used again.
 
   FIREHERO   4x Valborg
   ROARING    4x Zaschack

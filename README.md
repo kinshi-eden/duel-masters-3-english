@@ -1,18 +1,30 @@
 # Duel Masters 3 (GBA) – English translation
 
 Fan translation of the Japan-only Game Boy Advance game **Duel Masters 3**. This repository holds the translated
-script and the tools that build the English ROM and the `.bps` patch. It contains no ROM and no data extracted from
-the game; everything game-specific is read from your own copy of the Japanese ROM during the build.
+script and the tools that build the English ROM and the `.bps` patch. It contains no ROM, and the game's Japanese
+script is not included (only the Japanese card names, which the tools use as keys, and a few strings the translation
+leaves alone); everything else game-specific is read from your own copy of the Japanese ROM during the build.
 
-Just want to play? Everything is in [`release/`](release): open `Duel Masters 3 English Patcher.html` in your browser
-(it works offline) or apply the `.bps` patch for your ROM; `release/README.txt` has the details.
+Just want to play? Everything is in [`release/`](release):
 
-**Italiano:** there is also an Italian version in [`release/italian/`](release/italian): open `Duel Masters 3 Italian Patcher.html` in your browser, or apply the Italian `.bps` patch for your ROM
+1. Click `Duel Masters 3 English Patcher.html` there. GitHub cannot show the page itself ("we can't show files that
+   are this big"), so download it.
+2. Use the **Download raw file** button (the arrow at the top right of the file view), not "View raw", which only shows
+   source code. On a narrow screen, such as a phone, look for "Download" in the "..." menu.
+3. Open the downloaded file in Chrome, Edge, Firefox or Safari. It works offline.
+
+On Android open the file with Chrome or Firefox, not with "HTML Viewer". On an iPhone or iPad the page does not run in
+the Files preview; use a computer. Or apply the `.bps` patch for your ROM with a patcher of your own;
+`release/README.txt` has the details. To get everything at once, use **Code > Download ZIP** on the main page.
+
+**Italiano:** there is also an Italian version in [`release/italian/`](release/italian): download `Duel Masters 3 Italian Patcher.html` in the same way and open it in your browser, or apply the Italian `.bps` patch for your ROM
 (instructions in Italian: `release/italian/LEGGIMI.txt`).
 
 **New cards (optional):** [`release/new-cards/`](release/new-cards) holds a second patcher page that also adds 236
-newer cards (sets DM-09 to DM-12). It works with or without a Duel Masters 2 ROM: without one, the old cards
-(sets 1-5) and the new cards come with placeholder pictures, and you can put your own pictures on the new cards.
+newer cards (sets DM-09 to DM-12); the regular page does not add them. Download this page in the same way.
+It works with or without a Duel Masters 2 ROM: without one, the old cards (sets 1-5) and the new cards come with
+placeholder pictures, and you can put your own pictures on the new cards. To get the new cards in the game, go to DM Center > Password, press
+R twice until the ABC tab (capital letters) is lit, and enter `NEWCARDS`: you get four of every new card.
 The tools that build that page, and a card editor for making your own cards, are in
 [duel-masters-3-card-editor](https://github.com/kinshi-eden/duel-masters-3-card-editor).
 
@@ -31,12 +43,11 @@ Then, from the `tools` folder:
 
 ```
 python extract.py "../Duel Masters 3.gba" ../script_jp     # Japanese text banks, used for card name lookups
-python cardrows.py                                        # card list rows -> build/cardrows.json
 python build.py ../script_en DM3_EN                       # -> build/DM3_EN_base.gba, build/DM3_EN.bps, ...
 ```
 
-The build makes two ROMs. `build/DM3_EN_base.gba` is the translation-only ROM, 16 MB, CRC32 `EF96D942` (the release
-build); `build/DM3_EN.bps` is the release patch that produces it. `build/DM3_EN_main.gba` (CRC32 `6D55575B`) also has
+The build makes two ROMs. `build/DM3_EN_base.gba` is the translation-only ROM, 16 MB, CRC32 `93079AC9` (the release
+build); `build/DM3_EN.bps` is the release patch that produces it. `build/DM3_EN_main.gba` (CRC32 `C5597D23`) also has
 the old cards (Sets 1-5), booster packs for them and a fifth "ultimate" deck per Free Duel rival;
 `build/DM3_EN_extras.bps` turns the first ROM into the second. Players get these extras only together with their own
 Duel Masters 2 ROM, through the patcher page (see below).
@@ -54,7 +65,7 @@ also copies data that moved.
 pack designs for the five old sets. If `Duel Masters 2 - Kirifuda Shoubu Ver. (Japan).gba` (CRC32 `4D6A5E1D`) is in
 the repository root as well, the last build steps (`tools/oldart_gfx.py`, `tools/oldpacks_art.py`) copy them into
 `build/DM3_EN.gba` (big pictures with the English names drawn on, small duel pictures, list thumbnails, pack
-pictures), which then has CRC32 `86BAA1E5`; the other ROMs and the `.bps` files stay without them. The build also
+pictures), which then has CRC32 `07A1FCFC`; the other ROMs and the `.bps` files stay without them. The build also
 writes `build/oldcards_addon.json` (only the English-name pixels and addresses, no DM2 data). With that and the Rev 0
 converter (see above) present, the build runs `tools/make_patcher_html.py`, which makes `build/share/Duel Masters 3
 English Patcher.html`: the offline page players use to patch either Japanese release. With their own Duel Masters 2
@@ -65,12 +76,12 @@ ROM the page also applies the extras patch and adds that ROM's art; without it, 
 | Folder | Contents |
 |---|---|
 | `script_en/` | The English script, one file per text bank (what the build inserts) |
-| `translation/` | Translation sources (story, menus, battle text, card names and card text); `tools/merge.py` applies them to `script_en/` |
+| `translation/` | Translation sources (story, menus, battle text, card names and card text); `tools/merge.py` applies them to `script_en/` (run `build.py` once first: it makes the font width tables that `merge.py` reads) |
 | `tools/` | Build pipeline: `build.py` runs text insertion, the VWF assembly (`vwf.asm`), and the graphics scripts (`*_gfx.py`, `imgtext.py`) |
 | `tools/art/` | Hand-drawn replacement graphics (WIN! oval, classroom sign); see `tools/art/README.txt` |
 | `italian/` | The files of the Italian version and its build script (see below) |
 | `release/` | The patches and patcher pages made by this build (no ROM data: they only work with your own ROMs) |
-| `build/banner_masks.json` | Cached banner letter shapes, so the build needs neither Pillow nor the Arial Black font |
+| `tools/banner_masks.json` | Cached banner letter shapes, so the build needs neither Pillow nor the Arial Black font |
 
 ## Notes
 
@@ -90,11 +101,11 @@ python italian/build_italian.py
 ```
 
 It copies the repository to `build/italian/`, puts the Italian files over it and builds there. The result is
-`build/italian/build/DM3_IT_base.gba` (CRC32 `407C29A2`), `DM3_IT.bps` and, with the optional ROMs of the sections above,
-the Rev 0 patch, `DM3_IT.gba` (CRC32 `4608A1FE`) and the Italian patcher page.
+`build/italian/build/DM3_IT_base.gba` (CRC32 `5F19A35B`), `DM3_IT.bps` and, with the optional ROMs of the sections above,
+the Rev 0 patch, `DM3_IT.gba` (CRC32 `A146FC51`) and the Italian patcher page.
 
 A change to an English tool that also exists in `italian/tools/` has to be made there too. Card, race, character, deck
-and set names stay in English. This is a first version: it was only partly checked in an emulator and has not been
+and set names stay in English. The translation was only partly checked in an emulator and has not been
 proofread by a native speaker yet, so corrections are welcome. The new-cards patcher page is English only.
 
 ## Licence
