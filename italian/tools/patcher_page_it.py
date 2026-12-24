@@ -5,6 +5,16 @@ T=[('<html lang="en">','<html lang="it">'),("<title>Duel Masters 3 English Patch
 ("""Turns your Japanese Duel Masters 3 ROM into the English version. Both Japanese releases work; the
 page finds out which one you have. Everything runs here in your browser, offline; nothing is uploaded.""","""Trasforma la tua ROM giapponese di Duel Masters 3 nella versione italiana. Vanno bene entrambe le edizioni
 giapponesi: la pagina riconosce da sola quale hai. Tutto avviene qui nel browser, offline; nulla viene caricato in rete."""),
+("""<b>This page cannot work here: it is shown without JavaScript.</b> Android: open the file with Chrome or
+Firefox (not "HTML Viewer"). iPhone / iPad: the Files preview cannot run it; use a computer, or an app that runs
+local web pages (for example Documents by Readdle).""","""<b>Qui questa pagina non può funzionare: è mostrata senza JavaScript.</b> Android: apri il file con Chrome o
+Firefox (non con "HTML Viewer"). iPhone / iPad: l'anteprima dell'app File non la esegue; usa un computer o un'app che
+esegue pagine web locali (per esempio Documents di Readdle)."""),
+("""<b>This page does not add the 236 new cards (sets DM-09 to DM-12, password NEWCARDS).</b> For those use the
+other page, "Duel Masters 3 English Patcher (New Cards).html", in the folder release/new-cards of
+github.com/kinshi-eden/duel-masters-3-english.""","""<b>Questa pagina non aggiunge le 236 nuove carte (set DM-09 - DM-12, password NEWCARDS).</b> Per quelle usa
+l'altra pagina, "Duel Masters 3 English Patcher (New Cards).html" (solo in inglese), nella cartella release/new-cards di
+github.com/kinshi-eden/duel-masters-3-english."""),
 ("1. Your Duel Masters 3 ROM","1. La tua ROM di Duel Masters 3"),("The Japanese Game Boy Advance ROM, unpatched (either release).","La ROM giapponese per Game Boy Advance, non modificata (una delle due edizioni)."),
 ("2. Optional: your Duel Masters 2 ROM","2. Facoltativo: la tua ROM di Duel Masters 2"),
 ("""If you add it, the game also gets the cards of Sets 1-5 with
@@ -25,6 +35,13 @@ non hai la ROM."""),
 ('"Reading..."','"Lettura..."'),("This file could not be read","Impossibile leggere questo file"),('"Duel Masters 2 found ("','"Trovato: Duel Masters 2 ("'),
 ("This is Duel Masters 2. Put it in box 2 and your Duel Masters 3 ROM in box 1.","Questo è Duel Masters 2. Mettilo nel riquadro 2 e la ROM di Duel Masters 3 nel riquadro 1."),
 ('KINDS[c][1] + " found ("','"Trovato: " + KINDS[c][1] + " ("'),("This is a Duel Masters 3 ROM. Put it in box 1.","Questa è una ROM di Duel Masters 3. Mettila nel riquadro 1."),
+("This is a .zip file. Unpack it first and pick the .gba file inside.","Questo è un file .zip. Estrailo e scegli il file .gba che contiene."),
+("This is a changed copy of Duel Masters 3 (CRC32 ","Questa è una copia modificata di Duel Masters 3 (CRC32 "),
+("): already patched with another version of the patch or with your own pictures, or a bad dump. Start again from your original Japanese ROM.","): già modificata con un'altra versione della patch o con immagini tue, oppure un dump difettoso. Riparti dalla tua ROM giapponese originale."),
+("This is a changed copy of Duel Masters 2 (CRC32 ","Questa è una copia modificata di Duel Masters 2 (CRC32 "),
+("), for example an already translated one. Box 2 needs the original Japanese ROM, CRC32 ","), per esempio già tradotta. Nel riquadro 2 serve la ROM giapponese originale, CRC32 "),
+("This is Duel Masters 1. This page is for Duel Masters 3.","Questo è Duel Masters 1. Questa pagina è per Duel Masters 3."),
+("This browser is too old for this page. Use a current Chrome, Edge, Firefox or Safari (2023 or later).","Questo browser è troppo vecchio per questa pagina. Usa una versione attuale di Chrome, Edge, Firefox o Safari (dal 2023 in poi)."),
 ("Unknown file (CRC32 ","File sconosciuto (CRC32 "),('toLocaleString("en") + " bytes). "','toLocaleString("it") + " byte). "'),
 ("Expected the Japanese Duel Masters 3 ROM: Rev 1 (","Serve la ROM giapponese di Duel Masters 3: Rev 1 ("),('") or Rev 0 ("','") o Rev 0 ("'),
 ("). Other copies (modified, trimmed or bad dumps) can't be patched.","). Altre copie (modificate, tagliate o difettose) non si possono usare."),

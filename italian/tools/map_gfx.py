@@ -12,7 +12,7 @@ from sprite_gfx import thin_width
 from build_font_vwf8 import F as THIN
 
 NAMES = {0x1274DC: "Casa mia", 0x124E58: "Koron-Koron", 0x124298: "Tempio", 0x127D54: "Centro DM",
-         0x12669C: "Duel Park", 0x125948: "Root's Lab", 0x128C34: "Duel Dome"}
+         0x12669C: "Duel Park", 0x125948: "Lab. Root", 0x128C34: "Duel Dome"}
 # Duel Dome (0x128C34, from the PSP savestate 1 dump): two 32x16 sprites at block tiles 80-87 / 112-119, dark
 # text (15) with a white outline (14) over the dome's highlight pixels (kept); all its cells are label cells
 

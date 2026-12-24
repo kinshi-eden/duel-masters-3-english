@@ -12,7 +12,6 @@ for d in ("tools", "translation", "script_en", "script_jp", "analysis"):
     if os.path.isdir(os.path.join(B, d)):
         shutil.copytree(os.path.join(B, d), os.path.join(O, d), ignore=shutil.ignore_patterns("__pycache__", "mgba*", "psp"))
 os.makedirs(os.path.join(O, "build"), exist_ok=True)
-shutil.copyfile(os.path.join(B, "build", "banner_masks.json"), os.path.join(O, "build", "banner_masks.json"))
 for d in ("tools", "translation", "build"):
     if os.path.isdir(os.path.join(I, d)): shutil.copytree(os.path.join(I, d), os.path.join(O, d), dirs_exist_ok=True)
 for f in os.listdir(B):
@@ -21,7 +20,7 @@ rom = next((f for f in ROMS if os.path.exists(os.path.join(O, f))), None)
 if not rom: raise SystemExit("put your Japanese ROM in the repository root as " + " or ".join(ROMS))
 if not os.path.isdir(os.path.join(O, "script_jp")): run("-I", "tools/extract.py", rom, "script_jp")
 T = os.path.join(O, "tools")
-run("-I", "build_font.py", os.path.join(O, rom), os.path.join(O, "build"), cwd=T); run("-I", "merge.py", cwd=T); run("cardrows.py", cwd=T); run("build.py", "../script_en", "DM3_IT", cwd=T)
+run("-I", "build_font.py", os.path.join(O, rom), os.path.join(O, "build"), cwd=T); run("-I", "merge.py", cwd=T); run("build.py", "../script_en", "DM3_IT", cwd=T)
 page = os.path.join(O, "build", "it_share", "Duel Masters 3 English Patcher.html")
 if os.path.exists(page): run("patcher_page_it.py", page, os.path.join(O, "build", "it_share", "Duel Masters 3 Italian Patcher.html"), cwd=T)
 print("Italian build:", os.path.join(O, "build"))

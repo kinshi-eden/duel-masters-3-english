@@ -16,7 +16,7 @@ MENUS = {  # tileset: [(tilemap, [labels top to bottom]), ...]
                (0x6371DC, ["Buste", "Duello lib.", "C. mensile", "Indietro"]),
                (0x637290, ["C. mensile", "Primavera", "Estate", "Autunno", "Inverno"])],
     0x6325A8: [(0x632824, ["Fusione", "Medaglie", "Indietro"])],
-    0x6348C0: [(0x6349D8, ["Auto", "Indietro"])],
+    0x6348C0: [(0x6349D8, ["Parla", "Indietro"])],
     0x630580: [(0x6307E8, ["Mazzo", "Stato", "Salva", "Sett. dopo", "Indietro"])],
     0x62DE44: [(0x62E2D8, ["Duello link", "Scambi", "Password", "Liv. rivali", "Indietro"]),
                (0x62E38C, ["Con GBA", "Senza GBA", "Risultati", "Indietro"]),

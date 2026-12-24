@@ -6,9 +6,8 @@
 *.svs
 script_jp/
 
-# build output (only the banner cache is tracked; the patches to share are in release/)
-build/*
-!build/banner_masks.json
+# build output (the patches to share are in release/)
+/build/
 
 # local tools and analysis output
 tools/armips/armips.exe

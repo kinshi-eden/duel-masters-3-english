@@ -681,6 +681,14 @@ Regole
 ・Questa creatura non pu{ essere
 　bloccata.
 
+#### 1AC2EC:139
+・Ogni volta che questa creatura
+　attacca, puoi scegliere una
+　creatura del Fuoco o della
+　Natura nella zona di battaglia e
+　farla tornare in mano al
+　proprietario.
+
 #### 1AC2EC:140
 ・Innesco scudo
 ・Pesca una carta per ogni
@@ -788,9 +796,10 @@ Regole
 #### 1AC2EC:159
 ・Rottura doppia
 ・Ogni volta che questa creatura
-　attacca, puoi scegliere una
-　creatura nella zona di battaglia
-　con "Bloccante" e distruggerla.
+　attacca, scegli una creatura
+　dell'avversario nella zona di
+　battaglia con "Bloccante" e
+　distruggila.
 
 #### 1AC2EC:160
 ・Quando questa creatura viene
@@ -1234,15 +1243,39 @@ Regole
 　attacca, riprendi in mano tutte le
 　creature dalla tua zona del mana.
 
+#### 1AC2EC:230
+・Evoluzione: mettila su un tuo
+　Giant Insect.
+・Ogni volta che un'altra tua
+　creatura della Natura sta per
+　andare dalla zona di battaglia al
+　tuo cimitero, invece mettila nella
+　tua zona del mana.
+
 #### 1AC2EC:231
 ・Rottura doppia
 ・Questa creatura non pu{
 　attaccare le creature.
 
+#### 1AC2EC:232
+・Ogni volta che questa creatura
+　attacca, puoi mettere una carta
+　della Natura dal tuo cimitero
+　nella tua zona del mana.
+
 #### 1AC2EC:233
 ・Scegli un numero qualsiasi di tuoi
 　scudi e mettili nella tua zona del
 　mana.
+
+#### 1AC2EC:234
+・Questa creatura ottiene +1000
+　di potenza per ogni altra tua
+　creatura della Natura nella zona
+　di battaglia.
+・Questa creatura non pu{ essere
+　bloccata da creature con potenza
+　4000 o meno.
 
 #### 1AC2EC:235
 ・Quando metti questa creatura
@@ -1258,6 +1291,12 @@ Regole
 ・Aggiungi una carta dalla tua zona
 　del mana ai tuoi scudi a faccia in
 　gi|.
+
+#### 1AC2EC:237
+・Finch] tutte le carte nella tua
+　zona del mana sono della Natura,
+　questa creatura ottiene +3000
+　di potenza e ha "Rottura doppia".
 
 #### 1AC2EC:238
 ・Attaccante potente +3000
@@ -1584,6 +1623,17 @@ Regole
 #### 1AD484:034
 ・Innesco scudo
 
+#### 1AD484:035
+・Evoluzione: mettila su un tuo
+　Horned Beast.
+・Rottura doppia
+・Quando metti questa creatura
+　nella zona di battaglia, cerca nel
+　tuo mazzo. Puoi prendere una
+　creatura della Natura, mostrarla
+　all'avversario e metterla in mano.
+　Poi mischia il tuo mazzo.
+
 #### 1AD484:036
 ・Ogni Angel Command nella zona
 　di battaglia ottiene "Attaccante
@@ -1730,7 +1780,7 @@ Leggi i consigli per creare un mazzo.
 
 #### 1AF3B0:023
 Scegli la velocit[ del computer.
-{@48}Alta{@120}Media{@192}Bassa
+{@48}Alta{@120}Media{@190}Bassa
 
 #### 1AF3B0:024
 Un mazzo ha esattamente 40 carte.
@@ -1796,8 +1846,8 @@ Mi spiace, non hai abbastanza DP.
 Vinci duelli per ottenerne!
 
 #### 1AF3B0:035
-Scegli l'avversario. A: conferma B:
-torna al negozio
+Scegli l'avversario.
+A: conferma  B: torna al negozio
 
 #### 1AF3B0:046
 Eh eh, facciamo un duello di fuoco!
@@ -1903,6 +1953,10 @@ Kikikiki! Ancora un punto e vinco!
 
 #### 1AF3B0:074
 Mukikikikiii! Sei forte!
+
+#### 1AF3B0:075
+Ukikii! Guarda quant'\ forte il mio
+mazzo Natura!
 
 #### 1AF3B0:076
 Hmpf. Vediamo quanto vali...
@@ -2075,6 +2129,10 @@ Va bene cos^?
 #### 1AF3B0:116
 <CMD 0A> ottiene anche 2 buste!
 
+#### 1AF3B0:117
+Mazzo Super Rush Natura e Fuoco:
+attacca veloce e duro!
+
 #### 1AF3B0:118
 Fuoco e Oscurit[: distruzione!
 Spazzer{ via ogni creatura nemica!
@@ -2087,8 +2145,12 @@ mano! Non farai quello che vuoi!
 Luce e Acqua: mazzo superdifesa!
 Controllo il campo e ti logoro!
 
+#### 1AF3B0:121
+Mazzo Creature Giganti Natura e
+Luce: un solo gran colpo e via!
+
 #### 1AF3B0:122
-Quante <CMD 0A> nel mazzo?
+<CMD 0A>: quante copie?
 {@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1AF3B0:123
@@ -2101,7 +2163,7 @@ Ripristinarlo e tornare indietro?
 {@}S^{@}No<CMD 17 03 02 09 02>
 
 #### 1AF3B0:126
-Quante copie di <CMD 0A> dai?
+<CMD 0A>: quante ne dai?
 {@24}0{@60}1{@96}2{@132}3{@168}4
 
 #### 1AF3B0:127
@@ -2227,16 +2289,16 @@ Shaper Blue
 Bounce Beat
 
 #### 1AF3B0:175
-Jamila Poison
+Jamira Poison
 
 #### 1AF3B0:176
-Jamila Viper
+Jamira Viper
 
 #### 1AF3B0:177
-Jamila Venom
+Jamira Venom
 
 #### 1AF3B0:178
-Jamila Nox
+Jamira Nox
 
 #### 1AF3B0:187
 Vai! Bolshack Dragon!
@@ -2301,6 +2363,9 @@ E con questo, partita chiusa!
 #### 1AF3B0:207
 Ukikikikikikikikikiiiiiiiii!
 
+#### 1AF3B0:208
+Ukikikii! Ecco la forza della Natura!
+
 #### 1AF3B0:209
 Mukiki! Temi il mazzo monocolore!
 
@@ -2311,7 +2376,7 @@ Riesci a stare dietro a Dash-Horn?
 Che velocit[! Che potenza!
 
 #### 1AF3B0:212
-} ora di farla finita!
+} ora di chiuderla!
 
 #### 1AF3B0:213
 Ecco il mio attacco affilato!
@@ -2439,31 +2504,30 @@ costose.<wait>
 Con sole carte economiche, resterai
 senza forze a fine duello,<wait>
 e con sole carte costose l'avversario
-ti travolger[ prima che tu possa<wait>
-muoverti!<wait>
+ti travolger[ in un attimo!<wait>
 Vinci un torneo e potrai vedere le
 ricette dei mazzi rivali!<wait>
 Studia i mazzi dei tuoi rivali e impara
 da loro!
 
 #### 1AF3B0:247
-Quante <CMD 0A> nel mazzo?
+<CMD 0A>: quante copie?
 {@}0{@}1{@}2{@}3{@}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1AF3B0:248
-Quante <CMD 0A> nel mazzo?
+<CMD 0A>: quante copie?
 {@}0{@}1{@}2{@}3{@}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1AF3B0:249
-Quante <CMD 0A> nel mazzo?
+<CMD 0A>: quante copie?
 {@}0{@}1{@}2{@}3{@}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1AF3B0:250
-Quante <CMD 0A> nel mazzo?
+<CMD 0A>: quante copie?
 {@}0{@}1{@}2{@}3{@}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1AF3B0:251
-Quante <CMD 0A> nel mazzo?
+<CMD 0A>: quante copie?
 {@}0{@}1{@}2{@}3{@}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1AF3B0:252
@@ -2540,9 +2604,8 @@ Premi L per vedere i dettagli della
 carta sotto il cursore.<wait>
 Premi R per una spiegazione di cosa
 sta succedendo.<wait>
-Le carte rimaste nel mazzo e il
-cimitero sono nella schermata<wait>
-secondaria.<wait>
+Carte rimaste nel mazzo e cimitero
+sono nella schermata secondaria.<wait>
 Premi SELECT per mostrare la
 schermata secondaria.
 
@@ -2577,7 +2640,8 @@ Innesco scudo,<wait>
 puoi usarla subito senza pagarne il
 costo di mana.<wait>
 Le magie che di solito usi solo nel
-tuo turno funzionano anche in quello<wait>
+tuo turno<wait>
+funzionano anche in quello
 avversario,<wait>
 quindi puoi puntare a una grande
 rimonta!<wait>
@@ -2786,16 +2850,16 @@ Shaper Blue
 Bounce Beat
 
 #### 1B1898:069
-Jamila Poison
+Jamira Poison
 
 #### 1B1898:070
-Jamila Viper
+Jamira Viper
 
 #### 1B1898:071
-Jamila Venom
+Jamira Venom
 
 #### 1B1898:072
-Jamila Nox
+Jamira Nox
 
 #### 1B1898:073
 Black Dot
@@ -2862,37 +2926,37 @@ I dati salvati saranno sovrascritti.
 {@48}S^{@120}No<CMD 18 03 02 09 02>
 
 #### 1B1898:092
-Quante copie di <CMD 0A> dai?
+<CMD 0A>: quante ne dai?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 25 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1B1898:093
-Quante copie di <CMD 0A> dai?
+<CMD 0A>: quante ne dai?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 26 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1B1898:094
-Quante copie di <CMD 0A> dai?
+<CMD 0A>: quante ne dai?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 27 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1B1898:095
-Quante copie di <CMD 0A> dai?
+<CMD 0A>: quante ne dai?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 28 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1B1898:096
-Quante copie di <CMD 0A> dai?
+<CMD 0A>: quante ne dai?
 {@24}0{@60}1{@96}2{@132}3{@168}4<CMD 29 01 02 04 02 07 02 0A 02 0D 02>
 
 #### 1B1898:097
 Il Set 4, Challenge of Black
 Shadow, \ ora nei negozi di carte!<wait>
-Il fatale scontro tra ゔ e _ travolge
-tutti... Si comincia!!
+Il fatale scontro tra Luce e
+Oscurit[ travolge tutti! Si comincia!!
 
 #### 1B1898:098
 Ritorno al Centro DM.
 
 #### 1B1898:099
-Scegli l'avversario. Tasti L/R:
-cambia il suo mazzo.
+Scegli l'avversario.
+Tasti L/R: cambia il suo mazzo.
 
 #### 1B1898:100
 Hai vinto il torneo! Congratulazioni!<wait>
@@ -2913,12 +2977,12 @@ Collega un cavo Game Link. Premi
 B per annullare.
 
 #### 1B30D0:001
-Collega un cavo Game Link. B:
-annulla A: avvia
+Collega un cavo Game Link.
+B: annulla  A: avvia
 
 #### 1B30D0:002
-<CMD 0A> passa dal cimitero agli
-scudi.
+<CMD 0A> passa dal
+cimitero agli scudi.
 
 #### 1B30D0:003
 Errore di collegamento. Spegni e
@@ -3118,7 +3182,7 @@ Fuori al turno <CMD 0A>!
 di premio!
 
 #### 1B30D0:060
-Hai vinto tutti i 7 turni dell'Arena!
+Hai vinto tutti e 7 i turni dell'Arena!
 Il titolo va a <CMD 0A>!
 
 #### 1B30D0:061
@@ -3157,7 +3221,8 @@ Via!
 La password \ sbagliata.
 
 #### 1B30D0:068
-<CMD 0A> ottiene <CMD 0B>!
+<CMD 0A> ottiene
+<CMD 0B>!
 
 #### 1B30D0:069
 Ecco a te Duel Masters! Sono Sho,
@@ -3247,8 +3312,8 @@ Nuovo duellante: Gedo! Ora nei
 duelli liberi!
 
 #### 1B30D0:085
-Tasto A: conferma Tasto B:
-indietro
+Tasto A: conferma
+Tasto B: indietro
 
 #### 1B30D0:086
 Salvataggio fallito.
@@ -3674,83 +3739,83 @@ Usare l'abilit[ ↺ della creatura?
 {@}S^{@}No<CMD 17 03 02 0C 02>
 
 #### 1B4A0C:002
-Abilit[ ↺ di Arc Vine: scegli una
+Abilit[ ↺ di Arc Bine: scegli una
 creatura della Luce da tappare.
 
 #### 1B4A0C:003
-Abilit[ ↺ di F. Megacluster: scegli
-una creatura dell'Acqua da tappare.
+Per Fort Megacluster scegli una
+creatura dell'Acqua da tappare.
 
 #### 1B4A0C:004
-Abilit[ ↺ di Grazaldo: scegli una
+Abilit[ ↺ di Gigazald: scegli una
 creatura dell'Oscurit[ da tappare.
 
 #### 1B4A0C:005
-Abilit[ ↺ di Executor: scegli una
+Abilit[ ↺ di Executo: scegli una
 creatura del Fuoco da tappare.
 
 #### 1B4A0C:006
-Abilit[ ↺ di Babylon: scegli una
+Abilit[ ↺ di Vosh: scegli una
 creatura della Natura da tappare.
 
 #### 1B4A0C:007
-L'abilit[ di Arc Vine tappa creature
+L'abilit[ di Arc Bine tappa creature
 nella zona di battaglia.
 
 #### 1B4A0C:008
-L'abilit[ di F. Megacluster fa
+L'abilit[ di Fort Megacluster fa
 pescare una carta.
 
 #### 1B4A0C:009
-L'abilit[ di Grazaldo fa scartare
+L'abilit[ di Gigazald fa scartare
 l'avversario.
 
 #### 1B4A0C:010
-L'abilit[ di Executor potenzia una
+L'abilit[ di Executo potenzia una
 creatura.
 
 #### 1B4A0C:011
-L'abilit[ di Babylon mette una carta
+L'abilit[ di Vosh mette una carta
 del mazzo nella zona del mana.
 
 #### 1B4A0C:012
-L'abilit[ ↺ di Cosmogould riporta una
+L'abilit[ ↺ di Cosmogold riporta una
 magia dal mana alla mano.
 
 #### 1B4A0C:013
-L'abilit[ ↺ di Admis ti fa guardare 1
-scudo.
+L'abilit[ ↺ di Adomis ti fa guardare
+1 scudo.
 
 #### 1B4A0C:014
-L'abilit[ ↺ di Goule Chain tappa una
+L'abilit[ ↺ di Chen Treg tappa una
 creatura nella zona di battaglia.
 
 #### 1B4A0C:015
-L'abilit[ ↺ di Europica riporta una
+L'abilit[ ↺ di Aeropica riporta una
 creatura in mano.
 
 #### 1B4A0C:016
-L'abilit[ ↺ di Shineshell C. fa
-pescare una carta.
+L'abilit[ ↺ di Neon Cluster fa
+pescare 2 carte.
 
 #### 1B4A0C:017
 L'abilit[ ↺ di Sopian rende
 imbloccabile una creatura.
 
 #### 1B4A0C:018
-L'abilit[ ↺ di Tank Man distrugge
+L'abilit[ ↺ di Tank Mutant distrugge
 una creatura avversaria.
 
 #### 1B4A0C:019
-L'abilit[ ↺ di Paul d[ Sterminatore a
-una creatura.
+L'abilit[ ↺ di Lupa d[ Sterminatore
+a una creatura.
 
 #### 1B4A0C:020
-L'abilit[ ↺ di Reverse Soul riporta
+L'abilit[ ↺ di Grim Soul riporta
 in mano una creatura dell'Oscurit[.
 
 #### 1B4A0C:021
-L'abilit[ ↺ di Pikap's Driver
+L'abilit[ ↺ di Rikabu's Screwdriver
 distrugge un Bloccante avversario.
 
 #### 1B4A0C:022
@@ -3758,24 +3823,24 @@ L'abilit[ ↺ di Migasa d[ Rottura
 doppia a una creatura.
 
 #### 1B4A0C:023
-L'abilit[ ↺ di Muramasa Lizard d[
+L'abilit[ ↺ di Legionnaire Lizard d[
 Attaccante rapido.
 
 #### 1B4A0C:024
-L'abilit[ ↺ di Chamiria porta in mano
-una creatura dal mazzo.
+L'abilit[ ↺ di Charmilia porta in
+mano una creatura dal mazzo.
 
 #### 1B4A0C:025
-L'abilit[ ↺ di Blessing Totem mette
-nel mana una carta del cimitero.
+L'abilit[ ↺ di Bliss Totem mette fino
+a 3 carte del cimitero nel mana.
 
 #### 1B4A0C:026
 L'abilit[ ↺ di Mighty Bandit potenzia
 una creatura.
 
 #### 1B4A0C:027
-L'abilit[ ↺ di Millstone Man manda
-nel cimitero carte del mazzo nemico.
+Abilit[ ↺ di Millstone Man: carte
+del mazzo nemico nel cimitero.
 
 #### 1B4A0C:028
 Scegli 1 tua creatura in battaglia da
@@ -3824,8 +3889,8 @@ Scegli le tue creature da riportare
 dalla zona di battaglia alla mano.
 
 #### 1B4A0C:040
-Scegli <CMD 07> creature avversarie in
-battaglia da riportare in mano.
+Creature avversarie in battaglia da
+riportare in mano: <CMD 07>.
 
 #### 1B4A0C:041
 Attacco/abilit[ ↺ di Daidalos: scegli
@@ -3869,7 +3934,7 @@ aggiungilo alla mano.
 
 #### 1B4A0C:051
 Ogni giocatore mette le prime 2
-carte del mazzo negli scudi, coperte.
+carte del mazzo tra i suoi scudi.
 
 #### 1B4A0C:052
 Aggiungi quante carte vuoi agli scudi,
@@ -3880,8 +3945,8 @@ Scegli quante carte vuoi dalla mano
 da aggiungere agli scudi.
 
 #### 1B4A0C:054
-Scegli <CMD 07> carte dai tuoi scudi da
-prendere in mano.
+Scegli carte dai tuoi scudi da
+prendere in mano: <CMD 07>.
 
 #### 1B4A0C:055
 Scegli fino a 3 carte nel tuo cimitero
@@ -3892,12 +3957,12 @@ Carte tornate dal cimitero al mazzo:
 <CMD 07>.
 
 #### 1B4A0C:057
-Scegli il mana per pagare il costo. A:
-scegli R: conferma
+Scegli il mana per pagare il costo.
+A: scegli  R: conferma
 
 #### 1B4A0C:058
-Puoi controllare le carte. Tasto R:
-indietro
+Puoi controllare le carte.
+Tasto R: indietro
 
 #### 1B4A0C:059
 Mana insufficiente.
@@ -3952,19 +4017,19 @@ L'abilit[ ↺ di Rondobil mette una tua
 creatura negli scudi.
 
 #### 1B4A0C:073
-L'abilit[ ↺ di King Aquarius rende
-imbloccabile una creatura.
+L'abilit[ ↺ di King Benthos rende
+imbloccabili le creature dell'Acqua.
 
 #### 1B4A0C:074
-Metti fino a 2 carte dalla mano negli
-scudi, poi prendi altrettanti scudi.
+Metti fino a 2 carte negli scudi,
+poi prendi altrettanti scudi.
 
 #### 1B4A0C:075
 Scegli fino a 2 carte dalla mano da
 aggiungere agli scudi.
 
 #### 1B4A0C:076
-L'abilit[ ↺ di Aque Fencer riporta in
+L'abilit[ ↺ di Aqua Fencer riporta in
 mano una carta mana.
 
 #### 1B4A0C:077
@@ -3988,16 +4053,16 @@ Dove va <CMD 0A>?
 {@}Mana{@}Cimitero<CMD 2A 03 02 0C 02>
 
 #### 1B4A0C:082
-L'abilit[ ↺ di Galatianus riordina le
+L'abilit[ ↺ di Garatyano riordina le
 prime 3 carte del tuo mazzo.
 
 #### 1B4A0C:083
-L'abilit[ ↺ di Deathcarl fa scartare
-fino a 2 carte all'avversario.
+Con l'abilit[ ↺ di Crath Lade
+l'avversario scarta fino a 2 carte.
 
 #### 1B4A0C:084
-L'abilit[ ↺ di Battleship Man
-potenzia una creatura.
+L'abilit[ ↺ di Battleship Mutant
+potenzia le creature dell'Oscurit[.
 
 #### 1B4A0C:085
 Scegli 1 creatura della Luce o della
@@ -4008,27 +4073,27 @@ L'abilit[ ↺ di Sky Crusher manda al
 cimitero mana di entrambi.
 
 #### 1B4A0C:087
-L'abilit[ ↺ di Galliacruise potenzia le
+L'abilit[ ↺ di Galiacruse potenzia le
 tue creature del Fuoco.
 
 #### 1B4A0C:088
-L'abilit[ ↺ di Peepo's Crowbar
+L'abilit[ ↺ di Kipo's Contraption
 distrugge 1 creatura.
 
 #### 1B4A0C:089
-Per l'attacco/abilit[ ↺ di Brave G.,
-scegli 1 carta da scartare.
+Attacco/abilit[ ↺ di Headlong
+Giant: scegli 1 carta da scartare.
 
 #### 1B4A0C:090
-Per l'attacco/abilit[ ↺ di Brave G.
-\ stata scartata 1 carta.
+Attacco/abilit[ ↺ di Headlong
+Giant: scartata 1 carta.
 
 #### 1B4A0C:091
-L'abilit[ ↺ di Spin Totem potenzia
-una tua creatura.
+L'abilit[ ↺ di Spinning Totem
+potenzia le creature della Natura.
 
 #### 1B4A0C:092
-L'abilit[ ↺ di Glass Seed mette fino
+L'abilit[ ↺ di Tangle Fist mette fino
 a 3 carte dalla mano nel mana.
 
 #### 1B4A0C:093
@@ -4036,7 +4101,7 @@ Scegli fino a 3 carte dalla mano da
 mettere nel mana.
 
 #### 1B4A0C:094
-L'abilit[ ↺ di Shell Breeder riprende
+L'abilit[ ↺ di Brood Shell riprende
 in mano una creatura dal mana.
 
 #### 1B4A0C:095
@@ -4063,7 +4128,7 @@ cimitero.
 L'avversario scarta tutta la mano.
 
 #### 1B4A0C:101
-L'abilit[ ↺ di Katyusha mette in
+L'abilit[ ↺ di Kachua mette in
 battaglia un Dragon dal mazzo.
 
 #### 1B4A0C:102
@@ -4091,7 +4156,7 @@ Carte rimaste nel mazzo: <CMD 07>
 
 #### 1B4A0C:108
 Scegli una razza da stappare con
-l'abilit[ ↺ di Earl Noir.
+l'abilit[ ↺ di Tra Rion.
 
 #### 1B4A0C:109
 Dove va <CMD 0A>?
@@ -4103,7 +4168,7 @@ Dove va <CMD 0A>?
 
 #### 1B4A0C:111
 Scegli una razza da far tornare in
-mano con l'abilit[ ↺ di Pokira.
+mano con l'abilit[ ↺ di Hokira.
 
 #### 1B4A0C:112
 Scegli 1 scudo da girare a faccia in
@@ -4129,8 +4194,8 @@ Da quale mazzo scegli?
 {@}Rivale{@}Tuo<CMD 2A 03 02 0C 02>
 
 #### 1B4A0C:118
-Abilit[ ↺ di Venom Worm: scegli una
-razza che ottiene Sterminatore.
+Abilit[ ↺ di Venom Worm: scegli
+la razza che ottiene Sterminatore.
 
 #### 1B4A0C:119
 Scegli 1 tua carta in battaglia o uno
@@ -4141,7 +4206,7 @@ Scegli 1 altra creatura nel cimitero
 da riprendere in mano.
 
 #### 1B4A0C:121
-L'abilit[ di Burlesque ti d[ un turno
+L'abilit[ di Balesk Baj ti d[ un turno
 extra.
 
 #### 1B4A0C:122
@@ -4150,22 +4215,22 @@ potenza 4000 o meno.
 
 #### 1B4A0C:123
 Scegli una razza da potenziare con
-l'abilit[ ↺ di Jijo's Hammer.
+l'abilit[ ↺ di Gigio's Hammer.
 
 #### 1B4A0C:124
 Scegli una creatura con cui bloccare.
 
 #### 1B4A0C:125
-Scegli una razza da potenziare con
-l'abilit[ ↺ di Brave Trooper.
+Abilit[ ↺ di Silvermoon Trailblazer:
+scegli una razza da potenziare.
 
 #### 1B4A0C:126
-Cerca 1 Mighty Totem nel tuo mazzo
-e mettilo in mano.
+Cerca 1 Whispering Totem nel tuo
+mazzo e mettilo in mano.
 
 #### 1B4A0C:127
-Scegli <CMD 0B> dalla tua mano da
-mettere nella zona del mana.
+Scegli <CMD 0B> dalla tua
+mano da mettere nel mana.
 
 #### 1B4A0C:128
 Rivela la prima carta del mazzo: se \
@@ -4180,15 +4245,15 @@ Scegli una creatura in battaglia di cui
 usare l'abilit[ ↺.
 
 #### 1B4A0C:131
-L'abilit[ di Natalya tappa a caso
+L'abilit[ di Natalia tappa a caso
 creature avversarie: <CMD 07>.
 
 #### 1B4A0C:132
-L'abilit[ ↺ di Norka Solka fa tornare
+L'abilit[ ↺ di Nolka Solka fa tornare
 in mano una magia a caso.
 
 #### 1B4A0C:133
-Hurricane F. fa tornare in mano
+Hurricane Fish fa tornare in mano
 creature a caso: <CMD 07> a testa.
 
 #### 1B4A0C:134
@@ -4208,11 +4273,11 @@ Distrutte tutte le creature con
 potenza <CMD 07> o pi|.
 
 #### 1B4A0C:138
-Non c'erano creature con potenza <CMD 07>
-o pi|.
+Non c'erano creature con
+potenza <CMD 07> o pi|.
 
 #### 1B4A0C:139
-L'abilit[ di Flipple mette una
+L'abilit[ di Flipull mette una
 creatura a caso nella zona del mana.
 
 #### 1B4A0C:140
@@ -4232,8 +4297,8 @@ Va bene cos^?
 {@}S^{@}No<CMD 17 03 02 0C 02>
 
 #### 1B4A0C:144
-Riprendi in mano dal cimitero fino a <CMD 07>
-<CMD 0A> o Survivor.
+Riprendi dal cimitero fino a <CMD 07>
+<CMD 0A> o Sopravvissuti.
 
 #### 1BC648:001
 {K279} Rottura doppia
@@ -4907,9 +4972,9 @@ Riprendi in mano dal cimitero fino a <CMD 07>
 ・Ogni volta che questa creatura
 　attacca, puoi scegliere una
 　creatura del Fuoco o della
-　Natura dell'avversario nella zona
-　di battaglia e farla tornare in
-　mano al proprietario.
+　Natura nella zona di battaglia e
+　farla tornare in mano al
+　proprietario.
 
 #### 1BC648:140
 {K27F} Innesco scudo
@@ -5018,9 +5083,10 @@ Riprendi in mano dal cimitero fino a <CMD 07>
 #### 1BC648:159
 {K279} Rottura doppia
 ・Ogni volta che questa creatura
-　attacca, puoi scegliere una
-　creatura nella zona di battaglia
-　con "Bloccante" e distruggerla.
+　attacca, scegli una creatura
+　dell'avversario nella zona di
+　battaglia con "Bloccante" e
+　distruggila.
 
 #### 1BC648:160
 ・Quando questa creatura viene
@@ -6744,7 +6810,7 @@ Riprendi in mano dal cimitero fino a <CMD 07>
 ・Ogni tua creatura con Dragon
 　nella razza costa 2 in meno da
 　evocare. Non pu{ costare meno di
-　1.
+　2.
 
 #### 1C0808:191
 ・Distruggi una creatura
@@ -7045,11 +7111,10 @@ Riprendi in mano dal cimitero fino a <CMD 07>
 
 #### 1C0808:241
 ・Quando metti questa creatura
-　nella zona di battaglia, scegli fino
-　a 3 carte dal cimitero di un
-　giocatore. Quel giocatore le
-　aggiunge al suo mazzo e lo
-　mischia.
+　nella zona di battaglia, puoi
+　scegliere fino a 3 carte nel tuo
+　cimitero e rimischiarle nel tuo
+　mazzo.
 
 #### 1C2CEC:000
 Casa di <CMD 0A>. Qui puoi
@@ -7247,8 +7312,8 @@ Tasto R: mostra spiegazione
 START: fase successiva
 
 #### 1C2CEC:048
-START: mostra spiegazione Tasto
-R: fase successiva
+START: mostra spiegazione
+Tasto R: fase successiva
 
 #### 1C2CEC:049
 Comandi di duello impostati sul Tipo
@@ -7930,7 +7995,8 @@ Guardale nella schermata di modifica
 del mazzo!
 
 #### 1C2CEC:226
-<CMD 0A> ottiene <CMD 0B>!
+<CMD 0A> ottiene
+<CMD 0B>!
 
 #### 1C2CEC:227
 Peccato, <CMD 0A>.<wait>
@@ -7963,8 +8029,7 @@ Torna presto nell'Arena!
 Peccato, <CMD 0A>.<wait>
 Contro i mazzi del Set 3, occhio agli
 scudi!<wait>
-Dopo Deep Green Magic Circle o
-Emeral,<wait>
+Dopo Mana Nexus o Emeral,<wait>
 \ probabile che sia stato nascosto
 un Innesco scudo!<wait>
 All'inizio del duello pu{ convenire
@@ -7981,8 +8046,8 @@ Se c'\ un rivale che proprio non
 riesci a battere,<wait>
 metti nel mazzo carte forti contro la
 sua civilt[!<wait>
-Aries e Genocide hanno una potenza
-alta. Te le consiglio!<wait>
+Aeris e Photocide hanno una
+potenza alta. Te le consiglio!<wait>
 Torna presto nell'Arena!
 
 #### 1C2CEC:231
@@ -8147,20 +8212,20 @@ Attacca <CMD 0A>?
 scudo. Scegli un Bloccante.
 
 #### 1C53C0:013
-<CMD 0A> \ sotto attacco.
-Scegli un Bloccante.
+<CMD 0A> \ sotto
+attacco. Scegli un Bloccante.
 
 #### 1C53C0:014
 Blocca con <CMD 0A>?
 {@}S^{@}No<CMD 17 03 02 0C 02>
 
 #### 1C53C0:015
-<CMD 0A> passa dagli scudi
-alla mano.
+<CMD 0A> passa dagli
+scudi alla mano.
 
 #### 1C53C0:016
-<CMD 0A> passa dagli scudi
-alla mano.<wait>
+<CMD 0A> passa dagli
+scudi alla mano.<wait>
 Innesco scudo di <CMD 0A>
 {@}Usa{@}Non usare<CMD 2C 03 02 0C 02>
 
@@ -8204,12 +8269,12 @@ In attesa dell'avversario.
 
 #### 1C53C0:028
 Metti <CMD 0A> nel mana.
-Tasto B: annulla<F7>Scegli il mana per il
-costo. A: scegli R: conferma
+Tasto B: annulla<F7>Scegli il mana per pagare il costo.
+A: scegli  R: conferma
 
 #### 1C53C0:029
-Scegli il mana per pagare il costo. A:
-scegli R: conferma
+Scegli il mana per pagare il costo.
+A: scegli  R: conferma
 
 #### 1C53C0:030
 Va bene questo mana?
@@ -8281,7 +8346,7 @@ Vuoi pescare? Mazzo: <CMD 07>
 {@}S^{@}No<CMD 2C 03 02 0C 02>
 
 #### 1C53C0:048
-Quante carte per <CMD 0A>?
+<CMD 0A>: quante carte?
 Nel mazzo: <CMD 07>
 
 #### 1C53C0:049
@@ -8289,7 +8354,7 @@ Va bene <CMD 07>?
 {@}S^{@}No<CMD 17 03 02 0C 02>
 
 #### 1C53C0:050
-Quante carte per <CMD 0A>?
+<CMD 0A>: quante carte?
 Nel mazzo: <CMD 07>
 
 #### 1C53C0:051
@@ -8297,11 +8362,11 @@ Ci sono creature che devono
 attaccare.
 
 #### 1C53C0:052
-Scegli fino a <CMD 07> tue creature: non si
-possono bloccare in questo turno.
+Scegli tue creature (max <CMD 07>): non
+sono bloccabili in questo turno.
 
 #### 1C53C0:053
-Scegli fino a <CMD 07> creature avversarie
+Scegli creature avversarie (max <CMD 07>)
 in battaglia e tappale.
 
 #### 1C53C0:054
@@ -8313,8 +8378,8 @@ Scegli 1 creatura avversaria in
 battaglia e tappala.
 
 #### 1C53C0:056
-Scegli fino a <CMD 07> creature in battaglia:
-tornano in mano.
+Scegli creature in battaglia: tornano
+in mano (max <CMD 07>).
 
 #### 1C53C0:057
 Scegli una carta dal mazzo e mettila
@@ -8346,16 +8411,16 @@ Scegli 1 creatura nel tuo cimitero e
 riprendila in mano.
 
 #### 1C53C0:065
-Puoi controllare le carte. Tasto R:
-indietro
+Puoi controllare le carte.
+Tasto R: indietro
 
 #### 1C53C0:066
 Finire il controllo?
 {@}S^{@}No<CMD 17 03 02 0C 02>
 
 #### 1C53C0:067
-<CMD 0A> torna in mano dal
-cimitero.
+<CMD 0A> torna in mano
+dal cimitero.
 
 #### 1C53C0:068
 Scegli 1 creatura avversaria
@@ -8410,8 +8475,8 @@ Scegli una creatura dal mazzo e
 mettila in mano.
 
 #### 1C53C0:081
-<CMD 0A> va dal mazzo alla
-mano.
+<CMD 0A> va dal mazzo
+alla mano.
 
 #### 1C53C0:082
 Cerca 1 magia nel mazzo e mettila in
@@ -8422,8 +8487,8 @@ Nessuna carta \ stata messa in
 mano.
 
 #### 1C53C0:084
-Scegli e guarda fino a <CMD 07> scudi
-dell'avversario.
+Scegli e guarda scudi dell'avversario
+(max <CMD 07>).
 
 #### 1C53C0:085
 Tutta la mano \ stata scartata.
@@ -8445,8 +8510,8 @@ Scegli 1 carta dal mazzo e mettila
 nella zona del mana.
 
 #### 1C53C0:090
-<CMD 0A> va dal mazzo alla
-zona del mana.
+<CMD 0A> va dal mazzo
+alla zona del mana.
 
 #### 1C53C0:091
 Scegli 1 magia nella tua zona del
@@ -8536,23 +8601,23 @@ Scegli 1 creatura di costo 6 o pi| nel
 tuo mana: torna in mano.
 
 #### 1C53C0:114
-Scegli fino a <CMD 07> creature avversarie
+Scegli creature avversarie (max <CMD 07>)
 nella zona di battaglia.
 
 #### 1C53C0:115
-Scegli fino a <CMD 07> carte nella zona del
-mana dell'avversario.
+Scegli carte nella zona del mana
+dell'avversario (max <CMD 07>).
 
 #### 1C53C0:116
 Creature e carte mana
 dell'avversario sono tornate in mano.
 
 #### 1C53C0:117
-Scegli fino a <CMD 07> carte nel tuo mana e
-riprendile in mano.
+Scegli carte nel tuo mana (max <CMD 07>)
+e riprendile in mano.
 
 #### 1C53C0:118
-Scegli fino a <CMD 07> creature avversarie
+Scegli creature avversarie (max <CMD 07>)
 nella zona di battaglia.
 
 #### 1C53C0:119
@@ -8631,8 +8696,8 @@ Tappa le creature avversarie nella
 zona di battaglia.
 
 #### 1C53C0:141
-Scegli fino a <CMD 07> carte nella zona del
-mana: tornano in mano.
+Scegli carte nella zona del mana:
+tornano in mano (max <CMD 07>).
 
 #### 1C53C0:142
 Carte che puoi pescare: <CMD 07>. Carte
@@ -8651,8 +8716,8 @@ Distruggi tutte le creature con
 potenza 3000 o meno.
 
 #### 1C53C0:146
-Scegli fino a <CMD 07> creature nel tuo
-cimitero e riprendile in mano.
+Scegli creature nel tuo cimitero e
+riprendile in mano (max <CMD 07>).
 
 #### 1C53C0:147
 Le creature sono tornate in mano dal
@@ -8747,8 +8812,8 @@ Scegli fino a 2 tue creature da
 stappare alla fine del turno.
 
 #### 1C53C0:170
-Metti nel cimitero fino a <CMD 07> carte dal
-mana dell'avversario.
+Metti nel cimitero carte dal mana
+dell'avversario (max <CMD 07>).
 
 #### 1C53C0:171
 Cerca 1 creatura nel mazzo e mettila
@@ -8759,8 +8824,8 @@ Scegli 1 magia nella tua zona del
 mana e riprendila in mano.
 
 #### 1C53C0:173
-Ogni giocatore sceglie <CMD 07> proprie
-carte mana: tornano in mano.
+Ogni giocatore riprende in mano
+carte dal proprio mana: <CMD 07>.
 
 #### 1C53C0:174
 Aggiungi 1 carta dalla mano agli scudi
@@ -8861,8 +8926,8 @@ Scegli 1 magia della Luce nel tuo
 cimitero e riprendila in mano.
 
 #### 1C53C0:199
-Pesca fino a <CMD 07> carte. Carte rimaste
-nel mazzo: <CMD 08>
+Pesca carte (max <CMD 07>).
+Rimaste nel mazzo: <CMD 08>
 
 #### 1C53C0:200
 Scegli 1 creatura con potenza 2000
@@ -8909,8 +8974,8 @@ Distruggi 1 tua creatura per
 potenziarti.
 
 #### 1C53C0:211
-Three-Eyed DF ottiene Rottura
-doppia e potenza +2000.
+Three-Eyed Dragonfly ottiene
+Rottura doppia e potenza +2000.
 
 #### 1C53C0:212
 Nessuna carta pescata.
@@ -8946,51 +9011,51 @@ Non hai scelto nulla. Va bene?
 {@}S^{@}No<CMD 17 03 02 0C 02>
 
 #### 1C53C0:221
-<CMD 0A> attacca il giocatore.
-Scegli un Bloccante.
+<CMD 0A> attacca
+il giocatore. Scegli un Bloccante.
 
 #### 1C53C0:222
-Daba Torre, distrutto, entra nella
+Dava Torey, scartato, entra nella
 zona di battaglia.
 
 #### 1C53C0:223
-Scegli 1 Obsidian B. nel tuo mana da
-mettere in battaglia.
+Scegli 1 Obsidian Scarab nel tuo
+mana da mettere in battaglia.
 
 #### 1C53C0:224
-Obsidian B. va dalla zona del mana
-alla zona di battaglia.
+Obsidian Scarab va dalla zona del
+mana alla zona di battaglia.
 
 #### 1C53C0:225
 Scegli la creatura con la potenza pi|
 bassa in battaglia: distruggila.
 
 #### 1C53C0:226
-Scegli fino a <CMD 07> <CMD 0A> nel tuo
-cimitero: tornano in mano.
+Scegli fino a <CMD 07> <CMD 0A>
+nel cimitero: tornano in mano.
 
 #### 1C53C0:227
-Scegli 1 Ambush S. nel tuo mana da
-mettere in battaglia.
+Scegli 1 Ambush Scorpion nel tuo
+mana da mettere in battaglia.
 
 #### 1C53C0:228
-Ambush S. va dalla zona del mana
-alla zona di battaglia.
+Ambush Scorpion va dalla zona del
+mana alla zona di battaglia.
 
 #### 1C53C0:229
-L'abilit[ di Damned distrugge le
+L'abilit[ di Damudo distrugge le
 creature con potenza 3000 o meno.
 
 #### 1C53C0:230
-L'abilit[ di Damned ha distrutto le
-creature con potenza 3000 o meno.
+Damudo ha distrutto le creature
+con potenza 3000 o meno.
 
 #### 1C53C0:231
-L'abilit[ di Hauks fa scartare la
+L'abilit[ di Schuka fa scartare la
 mano a entrambi i giocatori.
 
 #### 1C53C0:232
-Scegli un Poppo Chappy da
+Scegli un Kip Chippotto da
 distruggere al suo posto.
 
 #### 1C53C0:233
@@ -8998,7 +9063,7 @@ Salvare <CMD 0A>?
 {@}S^{@}No<CMD 2C 03 02 0C 02>
 
 #### 1C53C0:234
-Poppo Chappy distrutto al posto di
+Kip Chippotto distrutto al posto di
 <CMD 0A>.
 
 #### 1C53C0:235
@@ -10514,18 +10579,18 @@ mazzo!<wait>
 
 #### 1CB870:001
 Un mazzo \ formato da 40 carte,
-scelte tra tutte quelle che possiedi.<wait>
+scelte tra tutte quelle che hai.<wait>
 Durante il duello \ il mazzo da cui
 peschi.<wait>
 Per costruire un mazzo ci sono 2
 regole!<wait>
-Il mazzo deve avere esattamente 40
-carte. Non una di pi|,<wait>
+Il mazzo deve avere esattamente
+40 carte. Non una di pi|,<wait>
 non una di meno!<wait>
 E non puoi mettere nel mazzo pi| di
 4 carte con lo stesso nome.<wait>
-Segui queste 2 regole e costruisci il
-mazzo che vuoi!<wait>
+Segui queste 2 regole e costruisci
+il mazzo che vuoi!<wait>
 
 
 #### 1CB870:002
@@ -10535,19 +10600,19 @@ Ognuna di queste fasi si chiama
 turno.<wait>
 In linea di massima, puoi usare le
 carte solo durante il tuo turno.<wait>
-Usa creature e magie per attaccare
-l'avversario,<wait>
+Usa creature e magie per
+attaccare l'avversario,<wait>
 
 
 #### 1CB870:003
-rompi tutti i suoi scudi, poi colpiscilo
-con un attacco e vinci!
+rompi tutti i suoi scudi, poi
+colpiscilo con un attacco e vinci!
 
 #### 1CB870:004
-Ti spiego come si leggono le carte di
-Duel Masters.<wait>
-Ci sono 2 tipi di carte: le creature e
-le magie.<wait>
+Ti spiego come si leggono le carte
+di Duel Masters.<wait>
+Ci sono 2 tipi di carte:
+le creature e le magie.<wait>
 
 
 #### 1CB870:005
@@ -10558,8 +10623,8 @@ zona di battaglia e lottano per te!<wait>
 
 
 #### 1CB870:006
-La loro illustrazione \ quadrata e la
-potenza \ in basso a sinistra.<wait>
+La loro illustrazione \ quadrata e
+la potenza \ in basso a sinistra.<wait>
 In una battaglia tra creature vince
 quella con pi| potenza.<wait>
 A parit[ di potenza, finiscono
@@ -10567,8 +10632,8 @@ entrambe nel cimitero.<wait>
 
 
 #### 1CB870:007
-Queste carte sono magie e ti aiutano
-nel duello.<wait>
+Queste carte sono magie e ti
+aiutano nel duello.<wait>
 Ogni magia ha un effetto potente,<wait>
 ma dopo l'effetto finisce nel
 cimitero. Si usa una volta sola.<wait>
@@ -10611,8 +10676,8 @@ informazioni.<wait>
 
 
 #### 1CB870:013
-In questa schermata puoi controllare
-le abilit[ della carta.<wait>
+In questa schermata puoi
+controllare le abilit[ della carta.<wait>
 
 
 #### 1CB870:014
@@ -10666,10 +10731,9 @@ usare.<wait>
 Quando una carta \ girata di lato, \
 tappata.<wait>
 Le carte mana tappate per pagare
-un costo e le creature che hanno<wait>
-attaccato<wait>
-o bloccato si trovano in questo
-stato.<wait>
+un costo<wait>
+e le creature che hanno attaccato
+o bloccato sono in questo stato.<wait>
 Una carta gi[ tappata non pu{
 essere riusata in quel turno<wait>
 per il mana, per attaccare o per
@@ -10697,8 +10761,8 @@ mazzo.<F6>
 #### 1CB870:028
 Un giocatore che finisce il mazzo
 perde la partita.<wait>
-Fa' attenzione a non pescare troppe
-carte.<wait>
+Fa' attenzione a non pescare
+troppe carte.<wait>
 Inoltre, chi gioca per primo non pu{
 pescare nel suo primo turno.<wait>
 } lo svantaggio che compensa il
@@ -10722,8 +10786,8 @@ creature potenti!<F6>
 #### 1CB870:031
 Una carta che entra nella zona del
 mana vale come mana.<wait>
-Non puoi pi| usarla per combattere o
-lanciarla come magia.<wait>
+Non puoi pi| usarla per combattere
+o lanciarla come magia.<wait>
 Pensa bene a quale carta caricare.<wait>
 Se non vuoi caricare, salta pure
 questa fase.<F6>
@@ -10735,8 +10799,8 @@ dalla mano tutte le carte che vuoi.<F6>
 #### 1CB870:033
 Il numero in alto a sinistra sulla
 carta \ il suo costo.<wait>
-Tappa altrettanto mana per giocare
-la carta.<wait>
+Tappa altrettanto mana per
+giocare la carta.<wait>
 Il mana che tappi deve includere
 almeno 1 mana della stessa<wait>
 civilt[ della carta che giochi.<F6>
@@ -10751,8 +10815,8 @@ Se hai carte e mana, puoi giocare
 quante carte vuoi in un turno.<wait>
 Naturalmente puoi anche passare
 senza giocarne nessuna.<wait>
-Quando non hai pi| niente da giocare,
-vai alla fase successiva.<F6>
+Quando non hai pi| niente da
+giocare, vai alla fase successiva.<F6>
 
 #### 1CB870:036
 In questa fase le tue creature
@@ -10763,8 +10827,8 @@ Prima scegli 1 creatura nella tua
 zona di battaglia con cui attaccare.<F6>
 
 #### 1CB870:037
-Possono attaccare solo le creature
-senza Debolezza da evocazione,<wait>
+Attaccano solo le creature senza
+Debolezza da evocazione,<wait>
 e devono anche essere stappate.<F6>
 
 #### 1CB870:038
@@ -10779,12 +10843,12 @@ oppure 1 delle sue creature tappate
 nella zona di battaglia.<F6>
 
 #### 1CB870:041
-Prima proviamo ad attaccare questa
-creatura avversaria.<F6>
+Prima proviamo ad attaccare
+questa creatura avversaria.<F6>
 
 #### 1CB870:042
-Una creatura che ha attaccato viene
-tappata per indicarlo.<F6>
+Una creatura che ha attaccato
+viene tappata per indicarlo.<F6>
 
 #### 1CB870:043
 Quando una creatura avversaria
@@ -11015,18 +11079,18 @@ tappata per indicarlo.<wait>
 E adesso, battaglia tra creature!<F6>
 
 #### 1CB870:078
-Qui la creatura che attacca \ in alto
-a sinistra<F6>
+Qui la creatura che attacca \ in
+alto a sinistra<F6>
 
 #### 1CB870:079
-e la creatura attaccata \ in basso a
-destra.<F6>
+e la creatura attaccata \ in basso
+a destra.<F6>
 
 #### 1CB870:080
 Una battaglia tra creature \ una
 gara di potenza!<wait>
-Vince la potenza maggiore. A parit[,
-sono distrutte entrambe.
+Vince la potenza maggiore.
+A parit[, sono distrutte entrambe.
 
 #### 1CB870:081
 La creatura che perde finisce nel
@@ -11035,8 +11099,8 @@ In caso di parit[, ci finiscono
 entrambe.<F6>
 
 #### 1CB870:082
-Finch] hai creature in grado di farlo,
-puoi continuare ad attaccare.<F6>
+Finch] hai creature in grado di
+farlo, puoi continuare ad attaccare.<F6>
 
 #### 1CB870:083
 Ora proviamo ad attaccare gli scudi
@@ -11054,7 +11118,8 @@ Uno scudo rotto va nella mano del
 suo proprietario.<wait>
 Quindi subire un attacco ti d[ pi|
 carte: \ l'occasione per reagire!<wait>
-E se uno scudo rotto che va in mano<wait>
+E se uno scudo rotto che va
+in mano<wait>
 \ una carta con Innesco scudo,
 senza pagare il suo costo di mana<wait>
 puoi usarla subito, sul momento.
@@ -11062,8 +11127,8 @@ puoi usarla subito, sul momento.
 #### 1CB870:086
 Carte che di norma useresti solo
 nella fase principale<wait>
-si possono usare gratis. Gli Inneschi
-scudo possono ribaltare il duello!<wait>
+si possono usare gratis. Con gli
+Inneschi scudo ribalti il duello!<wait>
 Pensa bene a quale scudo rompere!<F6>
 
 #### 1CB870:087
@@ -11291,7 +11356,7 @@ me?<wait>
 <CMD 0F 03 00>Se vinco io...<wait>
 <CMD 0F 02 00>S^, s^?<wait>
 <CMD 0F 03 00>Dammi la carta leggendaria, per
-favore♪<wait>
+favoreゔ<wait>
 <CMD 0D 10 00>
 
 #### 1CB870:140
@@ -12114,7 +12179,7 @@ al momento giusto!
 #### 1CF078:177
 {^216}☹Splash{K29D}
 Il mazzo Set 3 di Sho. La velocit[
-degli Humanoid pi| magie di Acqua e
+degli Human pi| magie di Acqua e
 Luce! Attacco del Fuoco,
 controllo della mano dell'Acqua,
 difesa della Luce: vuole tutto!
@@ -12707,8 +12772,8 @@ con Scarlet Skyterror.
 {^216}☹Evo Rush{K29D}
 Un mazzo Set 2. Un mazzo di
 creature evoluzione con 2 razze:
-Humanoid e Liquid People. Trovare
-le carte \ dura, ma la forza \
+Human e Liquid People. Trovare le
+carte \ dura, ma la forza \
 garantita!
 
 #### 1CF078:247
@@ -13030,11 +13095,12 @@ incontriamo, ti dar{ la caccia.<wait>
 Fufufu...
 
 #### 1D3CCC:000
-Collega il cavo Game Link. Tasto B:
-annulla
+Collega il cavo Game Link.
+Tasto B: annulla
 
 #### 1D3CCC:001
-Tasto A: continua Tasto B: annulla
+Tasto A: continua
+Tasto B: annulla
 
 #### 1D3CCC:002
 In attesa dell'altro giocatore...
@@ -13074,8 +13140,8 @@ Un altro duello?
 In attesa dell'altro giocatore...
 
 #### 1D3CCC:011
-Collegamento annullato. Tasto A:
-torna al Centro DM
+Collegamento annullato.
+Tasto A: torna al Centro DM
 
 #### 1D3CCC:012
 Ops, non c'\ pi| posto nei tuoi
@@ -13346,8 +13412,8 @@ E questo sarebbe un campione?
 Niente di speciale, ota.
 
 #### 1D3CCC:069
-Per prima cosa, ti spiego il tavolo da
-duello.<wait>
+Per prima cosa, ti spiego il tavolo
+da duello.<wait>
 
 
 #### 1D3CCC:070
@@ -13358,22 +13424,22 @@ Solo tu puoi vedere la tua mano.<F6>
 
 #### 1D3CCC:071
 Questa \ la tua zona del mana,<wait>
-dove crei il mana, l'energia per usare
-le carte.<wait>
+dove crei il mana, l'energia per
+usare le carte.<wait>
 Qui le carte si mettono capovolte.<F6>
 
 #### 1D3CCC:072
-Queste carte coperte sono gli scudi
-che ti proteggono.<wait>
-Non puoi guardare gli scudi, nemmeno
-i tuoi.<wait>
+Queste carte coperte sono gli
+scudi che ti proteggono.<wait>
+Non puoi guardare gli scudi,
+nemmeno i tuoi.<wait>
 Inizi con 5 scudi.<wait>
-Quando sono tutti rotti, se subisci un
-attacco diretto hai perso!<F6>
+Quando sono tutti rotti, se subisci
+un attacco diretto hai perso!<F6>
 
 #### 1D3CCC:073
-Questa \ la zona di battaglia, dove si
-scontrano le creature!<wait>
+Questa \ la zona di battaglia, dove
+si scontrano le creature!<wait>
 Le creature vengono evocate qui e
 combattono per te!<wait>
 Le creature avversarie stanno in
@@ -13394,8 +13460,8 @@ Ovviamente non puoi vederla.<F6>
 
 #### 1D3CCC:077
 Qui \ indicata la fase in corso.<wait>
-Quando il pannello \ rosso, \ il turno
-dell'avversario.<wait>
+Quando il pannello \ rosso, \ il
+turno dell'avversario.<wait>
 Quando il pannello \ blu, \ il tuo
 turno.<F6>
 
@@ -14084,8 +14150,7 @@ ota!
 Quante volte devo dirtelo? Blocca
 gli attacchi dell'avversario,<wait>
 poi attacca a senso unico con
-creature che non si possono<wait>
-bloccare.<wait>
+creature imbloccabili.<wait>
 Questo s^ che \ un duello
 intelligente!
 
@@ -15109,9 +15174,9 @@ vediamo in finale!
 ・Ogni volta che questa creatura
 　attacca, puoi scegliere una
 　creatura del Fuoco o della
-　Natura dell'avversario nella zona
-　di battaglia e farla tornare in
-　mano al proprietario.
+　Natura nella zona di battaglia e
+　farla tornare in mano al
+　proprietario.
 
 #### 1DD300:140
 {K27F} Innesco scudo
@@ -15220,9 +15285,10 @@ vediamo in finale!
 #### 1DD300:159
 {K279} Rottura doppia
 ・Ogni volta che questa creatura
-　attacca, puoi scegliere una
-　creatura nella zona di battaglia
-　con "Bloccante" e distruggerla.
+　attacca, scegli una creatura
+　dell'avversario nella zona di
+　battaglia con "Bloccante" e
+　distruggila.
 
 #### 1DD300:160
 ・Quando questa creatura viene
@@ -16946,7 +17012,7 @@ vediamo in finale!
 ・Ogni tua creatura con Dragon
 　nella razza costa 2 in meno da
 　evocare. Non pu{ costare meno di
-　1.
+　2.
 
 #### 1E1728:191
 ・Distruggi una creatura
@@ -18473,11 +18539,10 @@ vediamo in finale!
 
 #### 1E5234:173
 ・Quando metti questa creatura
-　nella zona di battaglia, scegli fino
-　a 3 carte dal cimitero di un
-　giocatore. Quel giocatore le
-　aggiunge al suo mazzo e lo
-　mischia.
+　nella zona di battaglia, puoi
+　scegliere fino a 3 carte nel tuo
+　cimitero e rimischiarle nel tuo
+　mazzo.
 
 #### 1E5234:174
 ・Ogni volta che un giocatore
@@ -18489,15 +18554,17 @@ vediamo in finale!
 　tua zona del mana e riprendila in
 　mano.
 ・Ogni tua magia costa 3 in meno
-　da lanciare.
+　da lanciare. Non pu{ costare
+　meno di 1.
 
 #### 1E5234:176
 ・Quando metti questa creatura
 　nella zona di battaglia, pesca una
 　carta.
 ・Alla fine del tuo turno, fai
-　tornare una creatura a caso in
-　mano al proprietario.
+　tornare in mano ai proprietari una
+　tua creatura e una creatura
+　dell'avversario, scelte a caso.
 
 #### 1E5234:177
 {K278} Bloccante
@@ -18689,7 +18756,8 @@ La password \ sbagliata.
 Hai gi[ inserito questa password.
 
 #### 1E73A8:117
-<CMD 0A> ottiene <CMD 0B>!
+<CMD 0A> ottiene
+<CMD 0B>!
 
 #### 1E73A8:118
 Crea nuovi mazzi o modifica quelli
@@ -19124,9 +19192,9 @@ battaglia.
 #### 1E73A8:223
 Carte che si influenzano e insieme
 diventano pi| forti. Magie
-Caricatore + Yuuk, Phenomenon +
-Full Command... Le combo sono
-infinite! Trova le tue!
+Caricatore + Yuluk, Fists of
+Forever + Relentless Blitz... Le
+combo sono infinite! Trova le tue!
 
 #### 1E73A8:224
 Icona ☺: i tuoi Sopravvissuti nella
@@ -19246,27 +19314,27 @@ Innocent Hunter nella creatura che
 vuoi!
 
 #### 1E73A8:242
-Un mazzo Crystal Fusion. Carica
+Un mazzo Mana Bonanza. Carica
 mana a ogni costo! Aumentalo con
-Crystal Fusion, poi con M.
-Creation riprendi Wyvern e
-Burlesque dalla zona del mana ed
+Mana Bonanza, poi con Mystic
+Dreamscape riprendi un Wyvern e
+Balesk Baj dalla zona del mana ed
 evolvi!
 
 #### 1E73A8:243
 Una busta extra!
 
 #### 1E73A8:244
-La mia carta tesoro: Gilliam!
+La mia carta tesoro: Giliam!
 
 #### 1E73A8:245
 La mia carta tesoro: Amnis!
 
 #### 1E73A8:246
-La mia carta tesoro: A. Nebula!
+La mia carta tesoro: Astral Warper!
 
 #### 1E73A8:247
-La mia carta tesoro: A. Nebula!
+La mia carta tesoro: Astral Warper!
 
 #### 1E73A8:248
 Vuoi scambiare per questa?
@@ -19618,7 +19686,7 @@ qui la tua forza?
 
 #### 1E8C90:087
 Il Cavaliere Bianco, Mikuni il
-Rapido, si fa avanti!
+Veloce, si fa avanti!
 
 #### 1E8C90:088
 Ngh! Tanta abilit[ in cos^ poca
@@ -21224,7 +21292,7 @@ anche contro i mazzi veloci!
 
 #### 1EB6D4:252
 Attacca con evoluzioni di 2 razze:
-Humanoid e Beast Folk! Manda al
+Human e Beast Folk! Manda al
 cimitero le creature nemiche pi|
 fastidiose con Rothus e Valkaizer!
 
@@ -21902,10 +21970,9 @@ Shobu?<wait>
 velocit[ pazzesca!<wait>
 <CMD 0F 03 00>Capisco... Allora non c'\ niente da
 fare.<wait>
-Pazienza.<wait>
-Continua a indagare su cosa
-combinano Mecha Shobu e<wait>
-compagnia.<wait>
+Pazienza. Continua a indagare<wait>
+su cosa combinano
+Mecha Shobu e compagnia.<wait>
 <CMD 0F 02 00>Va bene! ...Un momento, "e
 compagnia"!?<wait>
 <CMD 0F 03 00>La verit[ \ che... Mecha Shobu non
@@ -22287,8 +22354,8 @@ Dunque, cosa devo portare?
 
 #### 1EFF7C:166
 <CMD 0F 03 00>Va bene, allora...<wait>
-portami Iris.<wait>
-<CMD 0F 02 00>Eh eh eh! Iris ce l'ho gi[!<wait>
+portami Siri.<wait>
+<CMD 0F 02 00>Eh eh eh! Siri ce l'ho gi[!<wait>
 Ecco, che te ne pare!
 
 #### 1EFF7C:167
@@ -22299,13 +22366,15 @@ Aspettami! La trovo subito!<wait>
 <CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
 
 #### 1EFF7C:169
-<CMD 0F 03 00>Allora? Hai trovato <CMD 0B>?<wait>
+<CMD 0F 03 00>Allora? Hai trovato
+<CMD 0B>?<wait>
 <CMD 0F 02 00>Aspetta ancora un po', la sto
 cercando!<wait>
 <CMD 0F 01 00><CMD 0D 20 00><CMD 0E 30 00>
 
 #### 1EFF7C:171
-<CMD 0F 03 00>Allora? Hai trovato <CMD 0B>?<wait>
+<CMD 0F 03 00>Allora? Hai trovato
+<CMD 0B>?<wait>
 <CMD 0F 02 00>Eh eh eh! Trovata!
 
 #### 1EFF7C:172
@@ -22429,9 +22498,9 @@ LASCIAMI ANDARE! SUBITO!<wait>
 anche voi.<wait>
 Fate come vi pare.<wait>
 <CMD 0F 02 00>FAREMO VEDERE CHE NON
-SIAMO PIU' QUELLI DI<wait>
-QUANDO<wait>
-STAVAMO DA ROOT!<wait>
+SIAMO PIU' QUELLI<wait>
+DI QUANDO STAVAMO DA
+ROOT!<wait>
 <CMD 0F 01 00><CMD 0D 20 00>
 
 #### 1EFF7C:198
@@ -22439,7 +22508,8 @@ STAVAMO DA ROOT!<wait>
 <CMD 0F 05 04>
 
 #### 1EFF7C:201
-<CMD 0F 01 00><CMD 0A> ottiene <CMD 0B>!<wait>
+<CMD 0F 01 00><CMD 0A> ottiene
+<CMD 0B>!<wait>
 <CMD 0F 05 02>
 
 #### 1EFF7C:204
@@ -22625,7 +22695,8 @@ Ahahah! Scusa! Stavolta ho vinto io!
 <CMD 0F 05 04>
 
 #### 1EFF7C:245
-<CMD 0A> ottiene <CMD 0B>!
+<CMD 0A> ottiene
+<CMD 0B>!
 
 #### 1F3DC8:001
 <CMD 0F 03 00><CMD 0A>, ho sentito che hai vinto
@@ -22714,9 +22785,8 @@ hai battuto il sommo Hakuoh.<wait>
 <CMD 0E 10 00>
 
 #### 1F3DC8:019
-Ma non credere di poter battere Mimi
-Tasogare e andartene come se niente<wait>
-fosse.<wait>
+Ma non credere di poter battere
+Mimi Tasogare e andartene cos^.<wait>
 Fufufu... Sei pronto?<wait>
 <CMD 0F 02 00>Auauauauaua...<wait>
 <CMD 0E 10 00>
@@ -22804,9 +22874,9 @@ stendo!
 vero era molto pi| forte!<wait>
 <CMD 0F 03 00>GHEGHEGHEGHEGHE...
 MALEDETTO...<wait>
-LA PUZZLE CARD CHE
-AVEVO PRESO CON TANTA<wait>
-FATICA...<wait>
+LA PUZZLE CARD...<wait>
+L'AVEVO PRESA CON
+TANTA FATICA...<wait>
 <CMD 0F 02 00>Ora fa' il bravo e seguimi!<wait>
 Ti porto dal Doc!<wait>
 <CMD 0F 03 00>GH! ME LA PAGHERAI!
@@ -23150,8 +23220,8 @@ sotto la mia guida...<wait>
 <CMD 0F 03 00>Purtroppo non aveva talento per i
 duelli<wait>
 e non riusciva proprio a migliorare...<wait>
-Ma quando sarebbe bastato ancora
-un po' di allenamento per renderlo<wait>
+Ma quando sarebbe bastato ancora<wait>
+un po' di allenamento per renderlo
 forte,<wait>
 si stanc{ dei duelli e mi lasci{...<wait>
 <CMD 0F 02 00>Era un tuo allievo, Doc...<wait>
@@ -23302,8 +23372,8 @@ duellare...<wait>
 Ah, giusto. Lascia che ti dica una
 cosa interessante.<wait>
 Pare che il campione della Battle
-Arena riceva di nuovo una Puzzle<wait>
-Card...<wait>
+Arena<wait>
+riceva di nuovo una Puzzle Card...<wait>
 Davvero... Il dottor Root \ cos^
 generoso.<wait>
 Non dovresti sbrigarti? Se non
@@ -23378,8 +23448,7 @@ duro colpo...<wait>
 <CMD 0F 02 00>DOTTOR SIGN, NON
 PREOCCUPARTI.<wait>
 BASTIAMO NOI PER I
-DUELLANTI DI QUESTA<wait>
-CITTA'!<wait>
+DUELLANTI DI QUI!<wait>
 <CMD 0F 03 00>Fufufu...<wait>
 Voi siete i miei unici alleati. Conto su
 di voi.<wait>
@@ -23693,8 +23762,8 @@ perdono!<wait>
 #### 1F3DC8:219
 <CMD 0F 02 00>Ma che dici!? Sign o non Sign,<wait>
 hai comunque usato Mecha Hakuoh
-per attaccare Mikuni e il maestro<wait>
-Aizen!<wait>
+per attaccare<wait>
+Mikuni e il maestro Aizen!<wait>
 <CMD 0F 03 00>Zitto! Questa non la dimenticher{
 mai e poi mai!<wait>
 Scemi, scemi!<wait>
@@ -23946,7 +24015,7 @@ DATO UN "CUORE"...<wait>
 NOI... PROTEG... GEREMO... IL
 DOTTOR SIGN...<wait>
 <CMD 0F 02 00>Mecha Shobu... tu...<wait>
-<CMD 0F 03 00>BEEEEEEEEEEEEEEEEEEP<wait>
+<CMD 0F 03 00>BIIIIIIIIIIIIIIIIIIP<wait>
 <CMD 0F 01 00><CMD 0E 30 00>
 
 #### 1F6AC0:024
@@ -24298,7 +24367,7 @@ DATO UN "CUORE"...<wait>
 IO... LE... VOGLIO... BENE...
 DOTTOR... SIGN...<wait>
 INSIEME... PER... SEMPRE...<wait>
-BEEEEEEEEEEEEEEEEEP<wait>
+BIIIIIIIIIIIIIIIIIP<wait>
 <CMD 0F 01 00><CMD 0D 20 00>
 
 #### 1F6AC0:091
@@ -24337,7 +24406,7 @@ quindi adesso sono il duellante pi|
 forte, giusto?<wait>
 <CMD 0F 03 00>Bene,<wait>
 allora daremo il via alla seconda
-Coppa del Duellante Pi| Forte,<wait>
+Sfida del Duellante Supremo,<wait>
 quindi mi servono indietro tutte
 quelle Puzzle Card.<wait>
 <CMD 0F 02 00>N... non ci credo!<wait>
@@ -24417,8 +24486,8 @@ posso e diventer{ ancora pi| forte!<wait>
 Non perder{ contro nessuno!
 
 #### 1F6AC0:118
-Non sono forte come Sho, ma credo
-di essere pi| forte di te!
+Non sono forte come Shobu, ma
+credo di essere pi| forte di te!
 
 #### 1F6AC0:119
 Uaaaaaah! Non ci credo, ho perso!
@@ -24680,7 +24749,7 @@ Oh-oh... Niente male!
 Beh, direi che \ tutto.
 
 #### 1F6AC0:193
-LA FACCIO FINITA QUI!
+LA CHIUDO QUI!
 
 #### 1F6AC0:194
 KH! } LA... FINE...?
@@ -25743,8 +25812,8 @@ questa!
 
 #### 1F9A50:203
 <CMD 0F 03 00>E allora chi \ il VERO campione
-che ha battuto il duellante pi|<wait>
-forte~?<wait>
+che ha battuto<wait>
+il duellante pi| forte~?<wait>
 Su, su, dillo! Chi \ DAVVERO il
 pi| forte~?<wait>
 <CMD 0F 02 00>Ngh! Hai vinto solo per caso...<wait>
@@ -26477,7 +26546,7 @@ Vai! Kizar Basiku!
 Vai! Kizar Basiku!
 
 #### 201E1C:160
-Permettimi di farla finita!
+Permettimi di chiuderla qui!
 
 #### 201E1C:161
 Punto tutto su questa carta!
@@ -26934,4 +27003,28 @@ ORA } LA TUA FINE!
 
 #### 20254C:055
 NON CADO FACILMENTE!
+
+#### 1B8774:242
+I tuoi scudi
+
+#### 1B8774:243
+Scudi avversari
+
+#### 1B8774:244
+Mano avversaria
+
+#### 1B8774:245
+Tu
+
+#### 1B8774:246
+Avversario
+
+#### 1B081C:046
+{^120}I tuoi scudi
+
+#### 1B081C:047
+{^120}Scudi avversari
+
+#### 1B081C:048
+{^108}Mano avversaria
 
