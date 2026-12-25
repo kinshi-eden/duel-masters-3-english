@@ -5,20 +5,20 @@ script and the tools that build the English ROM and the `.bps` patch. It contain
 script is not included (only the Japanese card names, which the tools use as keys, and a few strings the translation
 leaves alone); everything else game-specific is read from your own copy of the Japanese ROM during the build.
 
-Just want to play? Everything is in [`release/`](release):
+Just want to play?
 
-1. Click `Duel Masters 3 English Patcher.html` there. GitHub cannot show the page itself ("we can't show files that
-   are this big"), so download it.
-2. Use the **Download raw file** button (the arrow at the top right of the file view), not "View raw", which only shows
-   source code. On a narrow screen, such as a phone, look for "Download" in the "..." menu.
-3. Open the downloaded file in Chrome, Edge, Firefox or Safari. It works offline.
+1. **[Download the patcher page](https://github.com/kinshi-eden/duel-masters-3-english/releases/latest/download/Duel.Masters.3.English.Patcher.html)** (one file, 7 MB).
+2. Open the downloaded file in Chrome, Edge, Firefox or Safari and follow the steps. It works offline.
 
 On Android open the file with Chrome or Firefox, not with "HTML Viewer". On an iPhone or iPad the page does not run in
-the Files preview; use a computer, or an app that runs local web pages (for example Documents by Readdle). Or apply the `.bps` patch for your ROM with a patcher of your own;
-`release/README.txt` has the details. To get everything at once, use **Code > Download ZIP** on the main page.
+the Files preview; use a computer, or an app that runs local web pages (for example Documents by Readdle). Or [download the zip](https://github.com/kinshi-eden/duel-masters-3-english/releases/latest/download/Duel.Masters.3.English.zip)
+and apply the `.bps` patch for your ROM with a patcher of your own; the README in the zip has the details.
 
-**Italiano:** there is also an Italian version in [`release/italian/`](release/italian): download `Duel Masters 3 Italian Patcher.html` in the same way and open it in your browser, or apply the Italian `.bps` patch for your ROM
-(instructions in Italian: `release/italian/LEGGIMI.txt`).
+**Italiano:** there is also an Italian version: [download the Italian patcher page](https://github.com/kinshi-eden/duel-masters-3-english/releases/latest/download/Duel.Masters.3.Italian.Patcher.html)
+and open it in your browser, or [download the Italian zip](https://github.com/kinshi-eden/duel-masters-3-english/releases/latest/download/Duel.Masters.3.Italian.zip)
+and apply the `.bps` patch for your ROM (instructions in Italian: `LEGGIMI.txt` in the zip).
+
+All versions and what changed: [Releases](https://github.com/kinshi-eden/duel-masters-3-english/releases). The same files, with screenshots, are in [`release/`](release).
 
 **New cards (optional):** the same page can also add 236 newer cards (sets DM-09 to DM-12): tick "Add the 236 new
 cards" in step 3. It works with or without a Duel Masters 2 ROM: without one, the new cards
