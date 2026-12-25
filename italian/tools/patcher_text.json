@@ -76,7 +76,9 @@
     "civ1": "Acqua",
     "civ2": "Oscurità",
     "civ3": "Fuoco",
-    "civ4": "Natura"
+    "civ4": "Natura",
+    "to_dark": "Modalità scura",
+    "to_light": "Modalità chiara"
   },
   "js": {
     "lang": "it",
