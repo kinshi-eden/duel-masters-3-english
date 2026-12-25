@@ -14,18 +14,18 @@ Just want to play? Everything is in [`release/`](release):
 3. Open the downloaded file in Chrome, Edge, Firefox or Safari. It works offline.
 
 On Android open the file with Chrome or Firefox, not with "HTML Viewer". On an iPhone or iPad the page does not run in
-the Files preview; use a computer. Or apply the `.bps` patch for your ROM with a patcher of your own;
+the Files preview; use a computer, or an app that runs local web pages (for example Documents by Readdle). Or apply the `.bps` patch for your ROM with a patcher of your own;
 `release/README.txt` has the details. To get everything at once, use **Code > Download ZIP** on the main page.
 
 **Italiano:** there is also an Italian version in [`release/italian/`](release/italian): download `Duel Masters 3 Italian Patcher.html` in the same way and open it in your browser, or apply the Italian `.bps` patch for your ROM
 (instructions in Italian: `release/italian/LEGGIMI.txt`).
 
-**New cards (optional):** [`release/new-cards/`](release/new-cards) holds a second patcher page that also adds 236
-newer cards (sets DM-09 to DM-12); the regular page does not add them. Download this page in the same way.
-It works with or without a Duel Masters 2 ROM: without one, the old cards (sets 1-5) and the new cards come with
-placeholder pictures, and you can put your own pictures on the new cards. To get the new cards in the game, go to DM Center > Password, press
-R twice until the ABC tab (capital letters) is lit, and enter `NEWCARDS`: you get four of every new card.
-The tools that build that page, and a card editor for making your own cards, are in
+**New cards (optional):** the same page can also add 236 newer cards (sets DM-09 to DM-12): tick "Add the 236 new
+cards" in step 3. It works with or without a Duel Masters 2 ROM: without one, the new cards
+and 300 of the old cards (sets 1-5) show a "?" as picture. You can put your own pictures on the new cards. To get the new cards in the game, go
+to DM Center > Password, press the R button twice until the ABC tab (capital letters) is lit, and enter `NEWCARDS`: you get four of
+every new card. The details are in [`release/new-cards/`](release/new-cards).
+The tools that make these cards, and a card editor for making your own, are in
 [duel-masters-3-card-editor](https://github.com/kinshi-eden/duel-masters-3-card-editor).
 
 Related: [Duel Masters 1](https://github.com/kinshi-eden/duel-masters-1-english) and [Duel Masters 2](https://github.com/kinshi-eden/duel-masters-2-english).
@@ -49,8 +49,8 @@ python build.py ../script_en DM3_EN                       # -> build/DM3_EN_base
 The build makes two ROMs. `build/DM3_EN_base.gba` is the translation-only ROM, 16 MB, CRC32 `93079AC9` (the release
 build); `build/DM3_EN.bps` is the release patch that produces it. `build/DM3_EN_main.gba` (CRC32 `C5597D23`) also has
 the old cards (Sets 1-5), booster packs for them and a fifth "ultimate" deck per Free Duel rival;
-`build/DM3_EN_extras.bps` turns the first ROM into the second. Players get these extras only together with their own
-Duel Masters 2 ROM, through the patcher page (see below).
+`build/DM3_EN_extras.bps` turns the first ROM into the second. Players get these extras through the patcher
+page (see below): with their own Duel Masters 2 ROM, or together with the new cards.
 
 ### Optional: patch for the first release (Rev 0)
 
@@ -70,6 +70,10 @@ writes `build/oldcards_addon.json` (only the English-name pixels and addresses, 
 converter (see above) present, the build runs `tools/make_patcher_html.py`, which makes `build/share/Duel Masters 3
 English Patcher.html`: the offline page players use to patch either Japanese release. With their own Duel Masters 2
 ROM the page also applies the extras patch and adds that ROM's art; without it, it gives the translation-only ROM.
+The page itself is `tools/patcher_page.html`, its texts are in `tools/patcher_text.json`, and
+`node tools/test_patcher_page.js` tests it. The page in `release/` is the same one with the step for the new cards: it
+is made by `newcards/make_share.py` in
+[duel-masters-3-card-editor](https://github.com/kinshi-eden/duel-masters-3-card-editor).
 
 ## Layout
 
@@ -80,7 +84,7 @@ ROM the page also applies the extras patch and adds that ROM's art; without it, 
 | `tools/` | Build pipeline: `build.py` runs text insertion, the VWF assembly (`vwf.asm`), and the graphics scripts (`*_gfx.py`, `imgtext.py`) |
 | `tools/art/` | Hand-drawn replacement graphics (WIN! oval, classroom sign); see `tools/art/README.txt` |
 | `italian/` | The files of the Italian version and its build script (see below) |
-| `release/` | The patches and patcher pages made by this build (no ROM data: they only work with your own ROMs) |
+| `release/` | The patches and patcher pages (no ROM data: they only work with your own ROMs) |
 | `tools/banner_masks.json` | Cached banner letter shapes, so the build needs neither Pillow nor the Arial Black font |
 
 ## Notes
@@ -102,11 +106,14 @@ python italian/build_italian.py
 
 It copies the repository to `build/italian/`, puts the Italian files over it and builds there. The result is
 `build/italian/build/DM3_IT_base.gba` (CRC32 `5F19A35B`), `DM3_IT.bps` and, with the optional ROMs of the sections above,
-the Rev 0 patch, `DM3_IT.gba` (CRC32 `A146FC51`) and the Italian patcher page.
+the Rev 0 patch, `DM3_IT.gba` (CRC32 `A146FC51`) and the Italian patcher page. `node build/italian/tools/test_patcher_page.js DM3_IT`
+tests that page.
 
-A change to an English tool that also exists in `italian/tools/` has to be made there too. Card, race, character, deck
+A change to an English tool that also exists in `italian/tools/` has to be made there too, and a new text of the patcher
+page has to be added to `italian/tools/patcher_text.json`. Card, race, character, deck
 and set names stay in English. The translation was only partly checked in an emulator and has not been
-proofread by a native speaker yet, so corrections are welcome. The new-cards patcher page is English only.
+proofread by a native speaker yet, so corrections are welcome. The new cards are only in the English
+patcher page.
 
 ## Licence
 

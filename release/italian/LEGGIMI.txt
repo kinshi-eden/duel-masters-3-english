@@ -4,8 +4,32 @@
 Traduzione amatoriale, 25 dicembre 2026 (seconda versione).
 Qui ci sono solo le patch: serve la tua ROM giapponese. Nessuna ROM è inclusa.
 
-COME SI USA
-  1. Apri un programma per patch BPS, per esempio Rom Patcher JS (nel browser) o Floating IPS (Flips).
+COME SI USA (MODO FACILE)
+  1. Apri "Duel Masters 3 Italian Patcher.html" nel browser (su GitHub: clicca sul file, poi "Download raw file",
+     e apri il file scaricato). Funziona offline; i tuoi file restano sul tuo dispositivo.
+  2. Scegli la ROM giapponese di Duel Masters 3: vanno bene entrambe le edizioni.
+  3. Se ce l'hai, scegli anche la ROM di Duel Masters 2 - Kirifuda Shoubu Ver. (Japan), CRC32 4D6A5E1D, non
+     "Invincible Advance". Altrimenti premi "Continua senza".
+  4. Premi "Crea la ROM italiana". La pagina salva "Duel Masters 3 (Italian).gba".
+  Android: apri la pagina con Chrome o Firefox, non con "HTML Viewer". iPhone / iPad: l'anteprima dell'app File
+  non la esegue; usa un computer o un'app che esegue pagine web locali (per esempio Documents di Readdle).
+
+  Con Duel Masters 2 il gioco riceve le vecchie carte dei Set 1-5, le loro buste nel negozio e un quinto mazzo per
+  ogni rivale del Duello libero (CRC32 finale: A146FC51).
+  Nel gioco: nella schermata delle buste premi GIÙ per passare a quelle dei Set 1-5 e SU per tornare. Nel Duello
+  libero il quinto mazzo è la voce dopo i mazzi che hai sbloccato; se li hai sbloccati tutti e quattro, premi GIÙ
+  sul quarto. La password OLDCARDS (vedi PASSWORD.txt) dà quattro copie di ogni vecchia carta.
+
+  Salvataggi: un salvataggio della ROM senza questi extra funziona anche in quella con gli extra, non il contrario.
+  Usa il file di salvataggio (.sav), non un salvataggio rapido (save state) dell'emulatore: prima salva nel gioco
+  stesso, poi dai a una copia del file .sav lo stesso nome della nuova ROM.
+
+  Questa pagina non aggiunge le 236 nuove carte (set DM-09 - DM-12, password NEWCARDS). Quelle ci sono solo nella
+  pagina inglese, "Duel Masters 3 English Patcher.html", nella cartella release di
+  github.com/kinshi-eden/duel-masters-3-english.
+
+CON UN PROGRAMMA PER PATCH BPS
+  1. Apri il programma, per esempio Rom Patcher JS (nel browser) o Floating IPS (Flips).
   2. Scegli la ROM giapponese originale e la patch corrispondente, poi salva la nuova ROM.
 
   ROM: Duel Masters 3 (Japan), Rev 1                       CRC32 D2B9CFB6
@@ -14,18 +38,7 @@ COME SI USA
   patch: Duel Masters 3 (Italian) (Rev 0).bps              -> 5F19A35B (16 MB)
 
   Le patch controllano la ROM: se compare un errore di checksum, la ROM non è quella indicata sopra
-  (deve essere originale: non modificata, non tagliata).
-
-  MODO FACILE: apri "Duel Masters 3 Italian Patcher.html" nel browser (su GitHub: clicca sul file, poi
-  "Download raw file", e apri il file scaricato) e scegli la ROM.
-  Funziona offline e riconosce da sola l'edizione. Se aggiungi anche la tua ROM di Duel Masters 2, il gioco
-  riceve le vecchie carte dei Set 1-5, le loro buste nel negozio e un quinto mazzo per ogni rivale del
-  Duello libero (CRC32 finale: A146FC51).
-  Android: apri la pagina con Chrome o Firefox, non con "HTML Viewer". iPhone / iPad: l'anteprima dell'app File
-  non la esegue; usa un computer o un'app che esegue pagine web locali (per esempio Documents di Readdle).
-  Questa pagina non aggiunge le 236 nuove carte (set DM-09 - DM-12, password NEWCARDS). Per quelle c'è un'altra
-  pagina, solo in inglese: "Duel Masters 3 English Patcher (New Cards).html", nella cartella release/new-cards
-  di github.com/kinshi-eden/duel-masters-3-english.
+  (deve essere originale: non modificata, non tagliata). Gli extra di Duel Masters 2 ci sono solo nel modo facile.
 
 COSA È TRADOTTO
   Dialoghi, menu, messaggi di duello, regole, testi delle carte e scritte nella grafica.
@@ -55,7 +68,8 @@ NOVITÀ RISPETTO ALLA PRIMA VERSIONE (15 dicembre 2026)
   - Immagini grandi delle carte: a posto le barre del nome di Dark Hydra e Ultimate Dragon; tolto un punto nero
     accanto al nome di molte altre carte.
   - Corretti circa 20 testi delle carte, i nomi nei messaggi, nella storia e nella guida, e le lezioni sulle regole.
-  - La pagina spiega meglio che cosa non va in un file (file zip, ROM modificata, altro gioco).
+  - La pagina ha un nuovo aspetto che ti guida passo per passo e spiega meglio che cosa non va in un file (file zip,
+    ROM modificata, altro gioco).
 
 Progetto amatoriale senza scopo di lucro, non affiliato a Takara Tomy, Shogakukan o Wizards of the Coast.
 Per favore, non condividere ROM, nemmeno quelle già modificate.

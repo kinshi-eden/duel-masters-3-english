@@ -22,5 +22,5 @@ if not os.path.isdir(os.path.join(O, "script_jp")): run("-I", "tools/extract.py"
 T = os.path.join(O, "tools")
 run("-I", "build_font.py", os.path.join(O, rom), os.path.join(O, "build"), cwd=T); run("-I", "merge.py", cwd=T); run("build.py", "../script_en", "DM3_IT", cwd=T)
 page = os.path.join(O, "build", "it_share", "Duel Masters 3 English Patcher.html")
-if os.path.exists(page): run("patcher_page_it.py", page, os.path.join(O, "build", "it_share", "Duel Masters 3 Italian Patcher.html"), cwd=T)
+if os.path.exists(page): os.replace(page, os.path.join(O, "build", "it_share", "Duel Masters 3 Italian Patcher.html"))   # (its texts: tools/patcher_text.json of this folder)
 print("Italian build:", os.path.join(O, "build"))

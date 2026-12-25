@@ -6,21 +6,24 @@ Build date: 25 December 2026
 How to patch (the easy way)
   1. Open "Duel Masters 3 English Patcher.html" in your browser (on GitHub: click the file, then "Download
      raw file", and open the downloaded file). It works offline; nothing is uploaded.
-  2. Pick your Japanese Duel Masters 3 ROM. Both Japanese releases work; the page finds out which one
-     you have.
-  3. Optional: pick your Duel Masters 2 ROM too. Only then the game also gets the old cards, the old
-     booster packs and the ultimate decks (see below).
-  4. Click "Create English ROM" and save "Duel Masters 3 (English).gba".
+  2. Follow the steps on the page:
+     Step 1: choose your Japanese Duel Masters 3 ROM. Both Japanese releases work; the page finds out
+             which one you have.
+     Step 2: choose your Duel Masters 2 ROM, or click "Continue without it". With it the game also gets
+             the old cards, the old booster packs and the ultimate decks (see below).
+     Step 3: tick "Add the 236 new cards" if you want them (sets DM-09 to DM-12). The password NEWCARDS
+             works only in a game that was made with this box ticked. Without a Duel Masters 2 ROM
+             this also adds the old cards (300 of them with a "?" as picture), the old booster packs
+             and the ultimate decks. Details: folder new-cards.
+     Step 4: click "Create English ROM". The page saves "Duel Masters 3 (English).gba", or
+             "Duel Masters 3 (English) (New Cards).gba" if you ticked the box.
   The page checks every step; if your ROM isn't one it knows, it tells you instead of making a broken file.
   It needs a current browser (Chrome, Edge, Firefox or Safari from 2023 or later).
   Android: open the page with Chrome or Firefox, not with "HTML Viewer". iPhone / iPad: the Files preview
   cannot run it; use a computer, or an app that runs local web pages (for example Documents by Readdle).
 
-  This patcher does not add the 236 new cards (sets DM-09 to DM-12, password NEWCARDS). For those use
-  "Duel Masters 3 English Patcher (New Cards).html" in the folder release/new-cards of
-  github.com/kinshi-eden/duel-masters-3-english.
-
 The English ROM is 16 MB (16,777,216 bytes), CRC32 93079AC9 (07A1FCFC with the Duel Masters 2 extras).
+With the new cards it is 32 MB; its CRC32 is in the folder new-cards.
 
 Patching by hand (BPS patcher)
   If you prefer your own patcher (Rom Patcher JS, Floating IPS / Flips), use the patch for your release.
@@ -42,20 +45,24 @@ Patching by hand (BPS patcher)
 
 Optional: the extras that need Duel Masters 2
   Without a Duel Masters 2 ROM you get the English translation of Duel Masters 3 as the game is: its own
-  395 cards, its own booster packs, four decks per Free Duel rival.
+  395 cards, its own booster packs, four decks per Free Duel rival. (Exception: if you tick the new
+  cards, the three things below are in the game too, but 300 of the old cards then have a "?" as picture.)
   If you own
     Duel Masters 2 - Kirifuda Shoubu Ver. (Japan), 8,388,608 bytes, CRC32 4D6A5E1D
-  pick it in box 2 of the patcher page. Then the page also adds the three things below. If you already
-  made the translation-only ROM with this version of the page, you can pick it in box 1 to add them.
+  choose it in step 2 of the patcher page. Then the page also adds the three things below. If you already
+  made the translation-only ROM with this version of the page, you can choose it in step 1 to add them.
   Save files keep working when you add the extras: a save of the translation-only ROM works in the
   ROM with them. Not the other way round: once a save holds old cards, keep playing it with the ROM
   with the extras (the translation-only ROM has no list rows or pictures for those cards).
-  The Remove button next to box 2 takes the Duel Masters 2 ROM out again.
+  Use the save file (.sav), not a quick save (save state) of the emulator: a quick save of another ROM can
+  lose all your cards. Save inside the game before you change the ROM, and give a copy of the .sav file the
+  same name as the new ROM.
   (The earlier edition, Duel Masters 2 - Invincible Advance, is a different ROM and is not supported.)
 
   The old cards
     The 360 cards of Sets 1-5 (the cards of the earlier games) with their original pictures and English
-    names: in the card file, the deck editor, the lists and in duels. The password OLDCARDS gives four
+    names: in the card file, the deck editor, the lists and in duels. 60 of them are in Duel Masters 3
+    anyway, so the game grows from 395 to 695 cards. The password OLDCARDS gives four
     of each, once.
 
   Booster packs for the old sets
@@ -91,7 +98,9 @@ Changes since the release of 15 December 2026
     a black dot next to the name.
   - Card names in duel messages, help and Arena tips now match the cards. About 20 card texts, several names in the
     story and the messages of five tap abilities are corrected.
-  - The patcher page explains more clearly what is wrong with a file (zip file, changed ROM, another game).
+  - One patcher page instead of two: the 236 new cards are now a box to tick in this page. The page has a new
+    design that leads you through the steps, and it says more clearly what is wrong with a file (zip file, changed
+    ROM, another game). You can drop several files at once; it finds the right ones.
 
 Changes since the release of 26 November 2026
   New
@@ -113,8 +122,9 @@ Changes since the release of 26 November 2026
     (fixed 15 December 2026; saves keep working)
 
 Passwords
-  Enter them at the DM Center > Password: press R twice until the ABC tab (capital letters) is lit. The
-  original Japanese passwords still work too. Card passwords work once; WANTDP and GETBADGES can be used again.
+  Enter them at the DM Center > Password: press the R button twice until the ABC tab (capital letters) is lit. The
+  original Japanese passwords still work too. Card passwords work once; NEWCARDS, WANTDP and GETBADGES can be
+  used again.
 
   FIREHERO   4x Valborg
   ROARING    4x Zaschack
@@ -155,11 +165,13 @@ Passwords
   DADADAN7   all Set 7 cards x4
   DONDON8    all Set 8 cards x4
   BOOM9      all Set 9 cards x4
-  OLDCARDS   all old cards (Sets 1-5) x4 (only with the Duel Masters 2 extras; see below)
+  OLDCARDS   all old cards (Sets 1-5) x4 (only with Duel Masters 2 or the new cards; see below)
+  NEWCARDS   all 236 new cards x4 (repeatable; only in a ROM made with the new cards)
   WANTDP     +5000 DP (repeatable)
   GETBADGES  +100 badges (repeatable)
 
-  OLDCARDS is new to this patch and exists only in a ROM made with the Duel Masters 2 ROM (without
-  it the password is refused as wrong). The old cards then count as owned and work like every other card:
+  OLDCARDS is new to this patch. It exists in a ROM made with the Duel Masters 2 ROM or with the new cards;
+  in the translation-only ROM it is refused as wrong. In a ROM with the new cards it gives four of every new
+  card too. The old cards then count as owned and work like every other card:
   they have their own rows in the deck editor and the deck lists, and five new pages in the card
   file (DM-01 to DM-05, one page per civilization).
