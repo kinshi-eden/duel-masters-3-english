@@ -25,7 +25,7 @@ How to patch
   Android: open the page with Chrome or Firefox, not with "HTML Viewer". iPhone / iPad: the Files preview cannot run
   it; use a computer, or an app that runs local web pages (for example Documents by Readdle).
 
-The ROM with the new cards has CRC32 8B36D99E (32 MB) when made with the Duel Masters 2 ROM and 9A0559B9 when made
+The ROM with the new cards has CRC32 31825ADA (32 MB) when made with the Duel Masters 2 ROM and B0DD1E48 when made
 without it. With your own pictures the CRC differs.
 A ROM made without the Duel Masters 2 ROM cannot be given the original old-card pictures later: start again from
 your Japanese ROM and choose both ROMs.
@@ -39,7 +39,7 @@ The new cards' pictures
   matched; the list of names is on the page.
   On a phone choose the pictures from Files / Downloads, not from the photo gallery (it can hide the file names).
 
-  You can also put pictures on later: choose the ROM with the new cards (CRC32 8B36D99E or 9A0559B9) in step 1, then the
+  You can also put pictures on later: choose the ROM with the new cards (CRC32 31825ADA or B0DD1E48) in step 1, then the
   pictures in step 3.
 
 Save files
@@ -58,6 +58,10 @@ Get the new cards in the game
   The password OLDCARDS gives four of every old and new card, but only once. If you already used it in an earlier
   version, use NEWCARDS.
   The card file has five more pages for the new cards.
+
+Changes since the version of 25 December 2026
+  Saves keep working.
+  - Bombazar, Dragon of Destiny now gives its extra turn, and you lose the game at the end of that turn.
 
 Changes since the version of 15 December 2026
   Saves keep working. The changes of the regular English patch are in here too.
@@ -78,7 +82,7 @@ Differences from the printed cards
   The rules text shows the printed ability, but some new cards do less in this game or choose for you:
   - Without their special ability: Meloppe, Bluum Erkis (a plain double breaker), Glais Mejicula, Evil Incarnate,
     and Tropic Crawler and Ikaz (nothing happens when they block).
-  - Partly missing: Bombazar (no extra turn, and you do not lose), Miraculous Rebirth (no search), Zero Nemesis (only
+  - Partly missing: Miraculous Rebirth (no search), Zero Nemesis (only
     when it is the attacker), Dolmarks (your opponent keeps their mana card), Agira (no card for a block), Nemonex (no
     mana cards), Comet Eye (nothing untaps), Ryudmila (not shuffled into the deck), Techno Totem (no power attacker for
     the others; its text leaves this out), Warped Lunatron (no paying to untap; its text leaves this out; the computer's
@@ -88,7 +92,8 @@ Differences from the printed cards
     creature goes to the mana zone), Time Scout (also shows your opponent's hand), Jagraveen (destroyed after any battle
     in your opponent's turn), Deklowaz (you do not see your opponent's hand), Ularus (you look at the shields, they are
     not turned up), Live and Breathe (always takes the creature), Miraculous Meltdown (you can always cast it, but it
-    does nothing unless your opponent has more shields).
+    does nothing unless your opponent has more shields), Bombazar (no extra turn if it enters in your opponent's
+    turn).
   - The computer's Emergency Typhoon, Siren Concerto, Dolmarks and other cards with two steps do only the first step.
   - Vortex evolutions (Cruel Naga, Death Phoenix, Aura Pegasus, Wise Starnoid, Soul Phoenix) go on one creature of
     either race. Nothing happens when they leave the battle zone.
